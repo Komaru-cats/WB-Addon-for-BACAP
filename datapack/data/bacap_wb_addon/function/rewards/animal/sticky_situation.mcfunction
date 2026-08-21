@@ -1,0 +1,3 @@
+execute if score animal/sticky_situation wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/sticky_situation",title:"Sticky Situation",title_color:"green",desc:"Jump into a honey block to slide down it",desc_color:"#49DB49",tab:"Animals",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

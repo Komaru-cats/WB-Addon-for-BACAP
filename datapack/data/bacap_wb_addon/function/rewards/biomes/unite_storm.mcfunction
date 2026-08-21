@@ -1,0 +1,3 @@
+execute if score biomes/unite_storm wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/unite_storm",title:"Unite Storm",title_color:"dark_purple",desc:"Be near a Polar Fox, a Snow Golem, a Stray, a Snow Wolf, a Snow Rabbit, a Polar Bear and a Goat in a snow biome during snowfall (have them all within 16 blocks of you)",desc_color:"#C900C7",tab:"Biomes",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

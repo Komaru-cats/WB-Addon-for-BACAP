@@ -1,0 +1,3 @@
+execute if score building/your_door_was_locked wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/your_door_was_locked",title:"Your Door Was Locked",title_color:"green",desc:"Craft a door to stop monsters from entering your house",desc_color:"#49DB49",tab:"Building",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

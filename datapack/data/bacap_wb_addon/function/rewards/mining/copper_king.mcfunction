@@ -1,0 +1,3 @@
+execute if score mining/copper_king wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/copper_king",title:"Copper King",title_color:"dark_purple",desc:"Stand on a chest filled with copper blocks",desc_color:"#C900C7",tab:"Mining",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

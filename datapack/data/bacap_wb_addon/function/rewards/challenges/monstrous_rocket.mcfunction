@@ -1,0 +1,3 @@
+execute if score challenges/monstrous_rocket wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/monstrous_rocket",title:"Monstrous Rocket",title_color:"#FF2A2A",desc:"Kill a Warden with an empty inventory while both you and it are 500 blocks above the world",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

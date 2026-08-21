@@ -1,0 +1,3 @@
+execute if score biomes/ready_for_everything wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/ready_for_everything",title:"Ready for Everything",title_color:"#75E1FF",desc:"Wear a turtle shell, an elytra, golden leggings and leather boots to be ready for everything",desc_color:"#63BDD7",tab:"Biomes",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

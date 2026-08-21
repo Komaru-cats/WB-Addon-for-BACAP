@@ -1,0 +1,3 @@
+execute if score adventure/evelyn_evergreen wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/evelyn_evergreen",title:"Evelyn Evergreen",title_color:"green",desc:"Have an Allay deliver Spruce Saplings to you while chopping down trees",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

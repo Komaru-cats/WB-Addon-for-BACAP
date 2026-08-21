@@ -1,0 +1,3 @@
+execute if score nether/give_them_everything_they_want wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/give_them_everything_they_want",title:"Give Them Everything They Want",title_color:"dark_purple",desc:"Give every possible item to Piglins",desc_color:"#C900C7",tab:"Nether",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

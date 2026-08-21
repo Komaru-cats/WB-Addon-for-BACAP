@@ -1,0 +1,3 @@
+execute if score animal/the_wool_magnate wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/the_wool_magnate",title:"The Wool Magnate",title_color:"dark_purple",desc:"Fill your inventory with pink wool",desc_color:"#C900C7",tab:"Animals",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

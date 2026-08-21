@@ -1,0 +1,3 @@
+execute if score farming/a_balanced_diet wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"farming/a_balanced_diet",title:"A Balanced Diet",title_color:"dark_purple",desc:"Eat everything that is edible, even if it's not good for you",desc_color:"#C900C7",tab:"Farming",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

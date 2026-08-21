@@ -1,0 +1,3 @@
+execute if score farming/come_to_the_countryside wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"farming/come_to_the_countryside",title:"Come to the countryside!",title_color:"#75E1FF",desc:"Plant every single type of crop on farmland",desc_color:"#63BDD7",tab:"Farming",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

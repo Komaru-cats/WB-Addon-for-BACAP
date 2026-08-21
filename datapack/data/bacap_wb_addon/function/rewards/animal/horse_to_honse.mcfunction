@@ -1,0 +1,3 @@
+execute if score animal/horse_to_honse wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/horse_to_honse",title:"Horse to Honse",title_color:"#75E1FF",desc:"Get on a Horse, you've fed previously to be sure that you tame it",desc_color:"#63BDD7",tab:"Animals",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

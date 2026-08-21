@@ -1,0 +1,3 @@
+execute if score mining/cover_me_with_diamonds wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/cover_me_with_diamonds",title:"Cover Me With Diamonds",title_color:"green",desc:"Diamond armor saves lives",desc_color:"#49DB49",tab:"Mining",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

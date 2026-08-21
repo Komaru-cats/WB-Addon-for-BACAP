@@ -1,0 +1,3 @@
+execute if score challenges/silence_is_loud_here wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/silence_is_loud_here",title:"Silence Is Loud Here",title_color:"#FF2A2A", desc:"Step into the Outer Ring of the End Dimension",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"custom",custom_tier_blocks:50000000}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

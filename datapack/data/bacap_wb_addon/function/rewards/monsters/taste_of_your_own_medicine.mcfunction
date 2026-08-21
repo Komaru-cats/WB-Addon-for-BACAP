@@ -1,0 +1,3 @@
+execute if score monsters/taste_of_your_own_medicine wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/taste_of_your_own_medicine",title:"Taste of your own medicine",title_color:"dark_purple",desc:"Kill a witch with a splash potion",desc_color:"#C900C7",tab:"Monsters",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

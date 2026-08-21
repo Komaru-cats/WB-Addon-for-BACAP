@@ -1,0 +1,3 @@
+execute if score adventure/ominous_vault_hunter wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/ominous_vault_hunter",title:"Ominous Vault Hunter",title_color:"dark_purple",desc:"Unlock 100 Ominous Vaults across Trial Chambers",desc_color:"#C900C7",tab:"Adventure",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

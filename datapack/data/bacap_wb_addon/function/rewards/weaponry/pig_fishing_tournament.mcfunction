@@ -1,0 +1,3 @@
+execute if score weaponry/pig_fishing_tournament wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/pig_fishing_tournament",title:"Pig Fishing Tournament",title_color:"green",desc:"Pull a pig using a fishing rod",desc_color:"#49DB49",tab:"Weaponry",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

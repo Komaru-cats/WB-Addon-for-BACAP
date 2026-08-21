@@ -1,0 +1,3 @@
+execute if score nether/wub_wub_wub wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/wub_wub_wub",title:"Wub wub wub!",title_color:"#75E1FF",desc:"Obtain the Pigstep music disc from a Bastion Remnant",desc_color:"#63BDD7",tab:"Nether",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

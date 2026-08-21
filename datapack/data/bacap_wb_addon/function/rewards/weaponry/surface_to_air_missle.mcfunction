@@ -1,0 +1,3 @@
+execute if score weaponry/surface_to_air_missle wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/surface_to_air_missle",title:"Surface-to-Air Missile",title_color:"dark_purple",desc:"Give a Charged Creeper the levitation effect and set it on fire while it's airborne",desc_color:"#C900C7",tab:"Weaponry",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

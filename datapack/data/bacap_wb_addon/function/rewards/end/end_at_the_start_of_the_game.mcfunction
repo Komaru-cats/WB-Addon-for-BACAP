@@ -1,0 +1,3 @@
+execute if score end/end_at_the_start_of_the_game wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/end_at_the_start_of_the_game",title:"End at the Start of the Game",title_color:"dark_purple",desc:"Look at a natural End Crystal that was brought from the End to the Overworld through a Spyglass",desc_color:"#C900C7",tab:"The End",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

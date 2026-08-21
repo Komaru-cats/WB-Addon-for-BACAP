@@ -1,0 +1,3 @@
+execute if score challenges/explosive_elexir wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/explosive_elexir",title:"Explosive Elixir",title_color:"light_purple",desc:"Have every max possible level effect applied at the same time",desc_color:"#DE4ADC",tab:"Super Challenges",type:"add",tier:"hidden"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

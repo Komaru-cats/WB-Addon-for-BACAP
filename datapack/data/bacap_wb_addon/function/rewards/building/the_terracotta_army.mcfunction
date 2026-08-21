@@ -1,0 +1,3 @@
+execute if score building/the_terracotta_army wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/the_terracotta_army",title:"The Terracotta Army",title_color:"#75E1FF",desc:"Craft all 16 colors of terracotta (stained clay)",desc_color:"#63BDD7",tab:"Building",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

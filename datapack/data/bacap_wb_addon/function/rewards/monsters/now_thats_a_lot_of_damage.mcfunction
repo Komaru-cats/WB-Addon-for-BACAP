@@ -1,0 +1,3 @@
+execute if score monsters/now_thats_a_lot_of_damage wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/now_thats_a_lot_of_damage",title:"Now that's a lot of damage",title_color:"green",desc:"Succumb to the Warden",desc_color:"#49DB49",tab:"Monsters",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score end/last_hit wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/last_hit",title:"Last Hit",title_color:"dark_purple",desc:"Kill the Ender Dragon without any items in your inventory",desc_color:"#C900C7",tab:"The End",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

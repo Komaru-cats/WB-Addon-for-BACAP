@@ -1,0 +1,3 @@
+execute if score nether/diamond_beacon wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/diamond_beacon",title:"Diamond Beacon",title_color:"dark_purple",desc:"Create a full power beacon that consists entirely of diamond blocks",desc_color:"#C900C7",tab:"Nether",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

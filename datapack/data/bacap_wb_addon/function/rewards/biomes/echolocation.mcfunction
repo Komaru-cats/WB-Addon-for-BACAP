@@ -1,0 +1,3 @@
+execute if score biomes/echolocation wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/echolocation",title:"Echolocation",title_color:"green",desc:"Feed a dolphin fish to have it lead you to treasure",desc_color:"#49DB49",tab:"Biomes",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

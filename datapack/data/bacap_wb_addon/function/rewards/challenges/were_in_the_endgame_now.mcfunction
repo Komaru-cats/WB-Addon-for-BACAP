@@ -1,0 +1,3 @@
+execute if score challenges/were_in_the_endgame_now wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/were_in_the_endgame_now",title:"We're in the endgame now",title_color:"#FF2A2A",desc:"Construct a village in the End and defend it from a raid",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

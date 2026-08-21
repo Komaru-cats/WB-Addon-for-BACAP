@@ -1,0 +1,3 @@
+execute if score weaponry/a_throwaway_joke wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/a_throwaway_joke",title:"A Throwaway Joke",title_color:"green",desc:"Throw a trident at something. Note: Throwing away your only weapon is not a good idea",desc_color:"#49DB49",tab:"Weaponry",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score monsters/born_to_spawn wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/born_to_spawn",title:"Born to Spawn",title_color:"dark_purple",desc:"Stand on all types of naturally generated monster spawners",desc_color:"#C900C7",tab:"Monsters",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

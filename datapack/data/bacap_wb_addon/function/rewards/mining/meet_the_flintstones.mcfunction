@@ -1,0 +1,3 @@
+execute if score mining/meet_the_flintstones wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/meet_the_flintstones",title:"Meet The Flintstones",title_color:"green",desc:"Dig up some flint from a patch of gravel",desc_color:"#49DB49",tab:"Mining",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

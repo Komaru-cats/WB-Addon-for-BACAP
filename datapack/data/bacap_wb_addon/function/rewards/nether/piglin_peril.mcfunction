@@ -1,0 +1,3 @@
+execute if score nether/piglin_peril wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/piglin_peril",title:"Piglin Peril",title_color:"dark_purple",desc:"Obtain a Piglin Head by blowing up a Piglin with a Charged Creeper",desc_color:"#C900C7",tab:"Nether",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

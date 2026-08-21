@@ -1,0 +1,3 @@
+execute if score biomes/so_long_and_thanks_for_all_the_fish wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/so_long_and_thanks_for_all_the_fish",title:"So Long & Thanks For The Fish",title_color:"green",desc:"Get murdered by dolphins",desc_color:"#49DB49",tab:"Biomes",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

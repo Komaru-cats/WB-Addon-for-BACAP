@@ -1,0 +1,3 @@
+execute if score farming/combine_harvester wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"farming/combine_harvester",title:"Combine Harvester",title_color:"dark_purple",desc:"Use bone meal on everything that can be grown",desc_color:"#C900C7",tab:"Farming",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

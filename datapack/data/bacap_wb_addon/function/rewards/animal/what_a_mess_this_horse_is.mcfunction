@@ -1,0 +1,3 @@
+execute if score animal/what_a_mess_this_horse_is wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/what_a_mess_this_horse_is",title:"What a Mess This Horse Is!",title_color:"dark_purple",desc:"Ride a Horse that has less than 20 health points, moves slower than 9 blocks per second and jumps lower than 3 blocks",desc_color:"#C900C7",tab:"Animals",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score potion/you_need_a_mint wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"potion/you_need_a_mint",title:"You Need a Mint",title_color:"green",desc:"Collect dragon's breath in a glass bottle",desc_color:"#49DB49",tab:"Potions",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score adventure/all_around_the_world wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/all_around_the_world",title:"All Around the World",title_color:"dark_purple",desc:"Buy every kind of Explorer Map that can be bought from Cartographers",desc_color:"#C900C7",tab:"Adventure",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score statistics/did_you_get_mending_yet wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"statistics/did_you_get_mending_yet",title:"Did You Get Mending Yet?",title_color:"dark_purple",desc:"Break workstation blocks 1000 times",desc_color:"#C900C7",tab:"Statistics",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

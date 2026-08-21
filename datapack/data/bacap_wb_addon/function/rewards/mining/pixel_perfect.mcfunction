@@ -1,0 +1,3 @@
+execute if score mining/pixel_perfect wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/pixel_perfect",title:"Pixel Perfect",title_color:"dark_purple",desc:"Use a Spyglass to stare at a bat from at least 50 blocks away",desc_color:"#C900C7",tab:"Mining",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

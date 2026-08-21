@@ -1,0 +1,3 @@
+execute if score enchanting/small_targets wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/small_targets",title:"Small Targets",title_color:"dark_purple",desc:"Kill a baby Turtle, small Salmon, baby Rabbit, baby Cat, and a baby Axolotl with a single piercing shot",desc_color:"#C900C7",tab:"Enchanting",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

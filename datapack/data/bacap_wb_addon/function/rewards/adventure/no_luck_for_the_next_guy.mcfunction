@@ -1,0 +1,3 @@
+execute if score adventure/no_luck_for_the_next_guy wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/no_luck_for_the_next_guy",title:"No Luck for the Next Guy",title_color:"#75E1FF",desc:"Break a Vault so the next person to use this Trial Chamber can’t get the rewards",desc_color:"#63BDD7",tab:"Adventure",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

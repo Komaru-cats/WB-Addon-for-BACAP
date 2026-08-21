@@ -1,0 +1,3 @@
+execute if score potion/marine_marauder wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"potion/marine_marauder",title:"Marine Marauder",title_color:"green",desc:"Swim in water while having the Water Breathing effect",desc_color:"#49DB49",tab:"Potions",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

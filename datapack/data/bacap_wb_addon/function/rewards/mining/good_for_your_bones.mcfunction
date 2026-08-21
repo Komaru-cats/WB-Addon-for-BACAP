@@ -1,0 +1,3 @@
+execute if score mining/good_for_your_bones wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/good_for_your_bones",title:"Good For Your Bones",title_color:"green",desc:"Mine some Calcite encasing an Amethyst Geode",desc_color:"#49DB49",tab:"Mining",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score adventure/its_so_beast_like wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/its_so_beast_like",title:"It's So Beast-Like!",title_color:"#75E1FF",desc:"Slay a Ravager in a raid",desc_color:"#63BDD7",tab:"Adventure",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

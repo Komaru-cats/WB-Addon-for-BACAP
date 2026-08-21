@@ -1,0 +1,3 @@
+execute if score animal/bee_our_guest wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/bee_our_guest",title:"Bee Our Guest",title_color:"green",desc:"Use a bottle to collect Honey from a Beehive with a campfire beneath it so you don't aggravate the bees",desc_color:"#49DB49",tab:"Animals",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

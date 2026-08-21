@@ -1,0 +1,3 @@
+execute if score challenges/the_king_of_the_redskins wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/the_king_of_the_redskins",title:"The King of the Redskins",title_color:"#FF2A2A",desc:"Fill your inventory with redstone blocks",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

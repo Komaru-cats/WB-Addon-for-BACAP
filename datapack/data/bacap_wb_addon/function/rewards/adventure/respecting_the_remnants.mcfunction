@@ -1,0 +1,3 @@
+execute if score adventure/respecting_the_remnants wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/respecting_the_remnants",title:"Respecting the Remnants",title_color:"green",desc:"Using a Brush, carefully excavate a Pottery Sherd from a suspicious block",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

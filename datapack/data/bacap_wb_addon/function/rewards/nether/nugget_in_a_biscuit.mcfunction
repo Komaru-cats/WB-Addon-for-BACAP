@@ -1,0 +1,3 @@
+execute if score nether/nugget_in_a_biscuit wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/nugget_in_a_biscuit",title:"Nugget in a Biscuit",title_color:"green",desc:"Mine Nether Gold Ore for a pile of gold nuggets",desc_color:"#49DB49",tab:"Nether",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

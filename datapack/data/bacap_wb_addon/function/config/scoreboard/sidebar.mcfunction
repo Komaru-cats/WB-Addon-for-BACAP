@@ -1,0 +1,5 @@
+scoreboard objectives setdisplay list
+scoreboard objectives setdisplay sidebar
+scoreboard objectives setdisplay below_name
+scoreboard objectives setdisplay sidebar wb_real_contrib
+function bacap_wb_addon:ui/config/scoreboard_menu

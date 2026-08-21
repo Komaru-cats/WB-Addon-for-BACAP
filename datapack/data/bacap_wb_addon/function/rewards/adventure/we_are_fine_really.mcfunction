@@ -1,0 +1,3 @@
+execute if score adventure/we_are_fine_really wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/we_are_fine_really",title:"We Are Fine, Really",title_color:"dark_purple",desc:"Find a Woodland Mansion in the Pale Garden",desc_color:"#C900C7",tab:"Adventure",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

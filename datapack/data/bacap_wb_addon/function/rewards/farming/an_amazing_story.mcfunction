@@ -1,0 +1,3 @@
+execute if score farming/an_amazing_story wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"farming/an_amazing_story",title:"An amazing story!",title_color:"green",desc:"Finish writing in your book or get a book from another player",desc_color:"#49DB49",tab:"Farming",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score end/the_void_frogs wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/the_void_frogs",title:"The Void Frogs",title_color:"dark_purple",desc:"Lower a Frog into the void using a Slow Falling potion, then kill it so it becomes one with the void",desc_color:"#C900C7",tab:"The End",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

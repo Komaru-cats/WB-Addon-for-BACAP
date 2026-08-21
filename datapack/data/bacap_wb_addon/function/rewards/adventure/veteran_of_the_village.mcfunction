@@ -1,0 +1,3 @@
+execute if score adventure/veteran_of_the_village wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/veteran_of_the_village",title:"Veteran of the Village",title_color:"dark_purple",desc:"Attain the highest level of Hero of the Village",desc_color:"#C900C7",tab:"Adventure",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score enchanting/complete_enchanter wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/complete_enchanter",title:"Complete Enchanter",title_color:"dark_purple",desc:"Obtain every enchantment throughout your enchanting career",desc_color:"#C900C7",tab:"Enchanting",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

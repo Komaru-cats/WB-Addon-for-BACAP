@@ -1,0 +1,3 @@
+execute if score weaponry/shield_luck wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/shield_luck",title:"Shield Luck",title_color:"green",desc:"Protect yourself from an enemy's attack with your shield",desc_color:"#49DB49",tab:"Weaponry",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score adventure/smithing_with_style wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/smithing_with_style",title:"Smithing With Style",title_color:"dark_purple",desc:"Apply every type of armor trim at least once",desc_color:"#C900C7",tab:"Adventure",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

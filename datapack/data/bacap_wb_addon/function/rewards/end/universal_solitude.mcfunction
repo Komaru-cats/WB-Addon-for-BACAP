@@ -1,0 +1,3 @@
+execute if score end/universal_solitude wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/universal_solitude",title:"Universal Solitude",title_color:"light_purple",desc:"Have 42 Wardens in the End named \"Mason\"",desc_color:"#DE4ADC",tab:"The End",type:"add",tier:"hidden"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

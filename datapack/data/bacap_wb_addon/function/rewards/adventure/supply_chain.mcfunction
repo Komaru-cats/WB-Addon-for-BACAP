@@ -1,0 +1,3 @@
+execute if score adventure/supply_chain wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/supply_chain",title:"Supply Chain",title_color:"dark_purple",desc:"Buy dripstone blocks from a Villager in dripstone caves",desc_color:"#C900C7",tab:"Adventure",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

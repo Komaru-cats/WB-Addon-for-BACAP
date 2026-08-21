@@ -1,0 +1,3 @@
+execute if score nether/a_piglins_best_friend wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/a_piglins_best_friend",title:"A Piglin's Best Friend",title_color:"dark_purple",desc:"Give a total of 500 gold to Piglins during your nether adventures",desc_color:"#C900C7",tab:"Nether",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

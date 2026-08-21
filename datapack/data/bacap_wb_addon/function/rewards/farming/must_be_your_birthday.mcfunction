@@ -1,0 +1,3 @@
+execute if score farming/must_be_your_birthday wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"farming/must_be_your_birthday",title:"Must be your birthday",title_color:"#75E1FF",desc:"Eat 100 slices of cake",desc_color:"#63BDD7",tab:"Farming",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score building/no_chain_no_gain wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/no_chain_no_gain",title:"No Chain, No Gain",title_color:"green",desc:"Craft an Iron Chain using an Iron Ingot and Iron Nuggets",desc_color:"#49DB49",tab:"Building",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

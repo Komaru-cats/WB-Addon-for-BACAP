@@ -1,0 +1,3 @@
+execute if score weaponry/air_battle wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/air_battle",title:"Air Battle",title_color:"dark_purple",desc:"Kill 10 Chickens while both you and the Chickens are in the air, without using elytra, all in a single attempt, using a bow",desc_color:"#C900C7",tab:"Weaponry",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

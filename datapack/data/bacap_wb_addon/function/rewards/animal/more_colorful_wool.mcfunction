@@ -1,0 +1,3 @@
+execute if score animal/more_colorful_wool wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/more_colorful_wool",title:"More Colorful Wool!",title_color:"dark_purple",desc:"Place a stack of wool of every color",desc_color:"#C900C7",tab:"Animals",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

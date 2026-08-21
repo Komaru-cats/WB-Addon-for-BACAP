@@ -1,0 +1,3 @@
+execute if score animal/one_more_frog wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/one_more_frog",title:"One More Frog!",title_color:"light_purple",desc:"Breed two Frogs with a Frog's head trophy on your head",desc_color:"#DE4ADC",tab:"Animals",type:"add",tier:"hidden"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score enchanting/handmade_blinding wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/handmade_blinding",title:"Handmade Blinding",title_color:"#75E1FF",desc:"Wear a carved pumpkin enchanted with Curse of Binding",desc_color:"#63BDD7",tab:"Enchanting",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

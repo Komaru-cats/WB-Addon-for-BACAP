@@ -1,0 +1,3 @@
+execute if score end/anti_gravity_generator wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/anti_gravity_generator",title:"Anti-Gravity Generator",title_color:"dark_purple",desc:"Bring a shulker into the overworld and let it give you anti-gravity",desc_color:"#C900C7",tab:"The End",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

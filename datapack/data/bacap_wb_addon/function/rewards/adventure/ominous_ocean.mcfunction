@@ -1,0 +1,3 @@
+execute if score adventure/ominous_ocean wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/ominous_ocean",title:"Ominous Ocean",title_color:"dark_purple",desc:"Collect 64 ominous bottles of each level",desc_color:"#C900C7",tab:"Adventure",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

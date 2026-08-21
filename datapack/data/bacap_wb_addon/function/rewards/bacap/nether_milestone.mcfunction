@@ -1,0 +1,3 @@
+execute if score bacap/nether_milestone wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"bacap/nether_milestone",title:"Nether Milestone",title_color:"yellow",desc:"Complete every advancement in the Nether tab",desc_color:"#E5E74F",tab:"BlazeandCave's Advancements",type:"add",tier:"milestone"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

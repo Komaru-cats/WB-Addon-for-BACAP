@@ -1,0 +1,3 @@
+execute if score nether/electrifying_alliance wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/electrifying_alliance",title:"Electrifying Alliance",title_color:"dark_purple",desc:"Smite a ghast with lightning from the Overworld’s heavens",desc_color:"#C900C7",tab:"Nether",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

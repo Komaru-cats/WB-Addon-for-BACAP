@@ -1,0 +1,3 @@
+execute if score challenges/baron_munchausen wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/baron_munchausen",title:"Baron Munchausen",title_color:"#FF2A2A",desc:"Levitate up a distance of 1024 blocks",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

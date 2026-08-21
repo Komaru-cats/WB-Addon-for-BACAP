@@ -1,0 +1,3 @@
+execute if score adventure/jurassic_park wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/jurassic_park",title:"Jurassic Park",title_color:"dark_purple",desc:"Get 64 torchflowers and 64 pitcher plants",desc_color:"#C900C7",tab:"Adventure",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

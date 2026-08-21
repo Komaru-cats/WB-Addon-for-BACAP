@@ -1,0 +1,3 @@
+execute if score challenges/a_million_blocks_away wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/a_million_blocks_away",title:"A Million Blocks Away",title_color:"#FF2A2A", desc:"Travel a million blocks away from spawn",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"custom",custom_tier_blocks:100000000}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score monsters/dungeon_crawler wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/dungeon_crawler",title:"Dungeon Crawler",title_color:"#75E1FF",desc:"Defeat all kinds of mobs from special structures",desc_color:"#63BDD7",tab:"Monsters",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

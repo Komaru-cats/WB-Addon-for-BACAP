@@ -1,0 +1,3 @@
+execute if score nether/im_in_lava_with_you wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/im_in_lava_with_you",title:"I'm in Lava With You",title_color:"#75E1FF",desc:"Hit something while you and it are in lava",desc_color:"#63BDD7",tab:"Nether",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

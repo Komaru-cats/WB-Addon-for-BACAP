@@ -1,0 +1,3 @@
+execute if score animal/colorful_cavalry wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/colorful_cavalry",title:"Colorful Cavalry",title_color:"#75E1FF",desc:"Dye 16 sets of leather horse armor each with one of the individual colors",desc_color:"#63BDD7",tab:"Animals",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

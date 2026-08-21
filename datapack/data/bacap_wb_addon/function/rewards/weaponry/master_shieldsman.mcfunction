@@ -1,0 +1,3 @@
+execute if score weaponry/master_shieldsman wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/master_shieldsman",title:"Master Shieldsman",title_color:"dark_purple",desc:"Deflect an attack from every hostile monster",desc_color:"#C900C7",tab:"Weaponry",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score mining/my_work_here_is_done wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/my_work_here_is_done",title:"My work here is done",title_color:"green",desc:"Get caught in a cave-in of gravel",desc_color:"#49DB49",tab:"Mining",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

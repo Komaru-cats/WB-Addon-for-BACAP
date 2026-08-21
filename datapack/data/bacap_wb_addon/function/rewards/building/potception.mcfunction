@@ -1,0 +1,3 @@
+execute if score building/potception wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/potception",title:"Potception",title_color:"dark_purple",desc:"Put a brown shulker box full of decorated pots inside a decorated pot",desc_color:"#C900C7",tab:"Building",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

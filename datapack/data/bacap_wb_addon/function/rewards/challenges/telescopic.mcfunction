@@ -1,0 +1,3 @@
+execute if score challenges/telescopic wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/telescopic",title:"Telescopic",title_color:"#FF2A2A",desc:"Look at every mob using a Spyglass, each from at least 25 blocks away",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

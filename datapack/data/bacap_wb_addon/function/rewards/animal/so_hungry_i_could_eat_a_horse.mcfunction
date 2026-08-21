@@ -1,0 +1,3 @@
+execute if score animal/so_hungry_i_could_eat_a_horse wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/so_hungry_i_could_eat_a_horse",title:"So Hungry I Could Eat a Horse!",title_color:"#75E1FF",desc:"Feed a Horse every type of food that it can eat",desc_color:"#63BDD7",tab:"Animals",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

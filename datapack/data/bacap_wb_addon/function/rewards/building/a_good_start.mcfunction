@@ -1,0 +1,3 @@
+execute if score building/a_good_start wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/a_good_start",title:"A Good Start",title_color:"green",desc:"Chop down enough trees to collect a full stack of one log type",desc_color:"#49DB49",tab:"Building",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

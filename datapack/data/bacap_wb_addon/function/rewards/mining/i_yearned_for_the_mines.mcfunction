@@ -1,0 +1,3 @@
+execute if score mining/i_yearned_for_the_mines wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/i_yearned_for_the_mines",title:"I yearned for the mines",title_color:"dark_purple",desc:"Spend five in-game days below y-level 32",desc_color:"#C900C7",tab:"Mining",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

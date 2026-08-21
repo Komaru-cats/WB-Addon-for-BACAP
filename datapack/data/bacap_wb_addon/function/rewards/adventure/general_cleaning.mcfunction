@@ -1,0 +1,3 @@
+execute if score adventure/general_cleaning wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/general_cleaning",title:"General Cleaning",title_color:"dark_purple",desc:"Clean up each type of structure and spawner in the dungeon",desc_color:"#C900C7",tab:"Adventure",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

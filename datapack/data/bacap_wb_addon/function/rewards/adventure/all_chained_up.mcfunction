@@ -1,0 +1,3 @@
+execute if score adventure/all_chained_up wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/all_chained_up",title:"All chained up",title_color:"green",desc:"Trade for a piece of chain armor from an armorer villager",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score mining/get_a_lode_of_this wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/get_a_lode_of_this",title:"Get a Lode Of This!",title_color:"green",desc:"Craft a Lodestone using Chiseled Stone Bricks and an Iron Ingot",desc_color:"#49DB49",tab:"Mining",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

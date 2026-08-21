@@ -1,0 +1,3 @@
+execute if score mining/chestful_of_cobblestone wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/chestful_of_cobblestone",title:"Chestful of Cobblestone",title_color:"#75E1FF",desc:"Mine 1728 cobblestone, place it in a chest, then stand on it in victory",desc_color:"#63BDD7",tab:"Mining",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

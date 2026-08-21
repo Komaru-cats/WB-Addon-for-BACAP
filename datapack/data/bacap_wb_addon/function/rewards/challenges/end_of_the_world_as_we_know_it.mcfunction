@@ -1,0 +1,3 @@
+execute if score challenges/end_of_the_world_as_we_know_it wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/end_of_the_world_as_we_know_it",title:"End of the World as We Know It",title_color:"light_purple",desc:"Reach the world border in all 3 dimensions",desc_color:"#DE4ADC",tab:"Super Challenges",type:"add",tier:"hidden"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

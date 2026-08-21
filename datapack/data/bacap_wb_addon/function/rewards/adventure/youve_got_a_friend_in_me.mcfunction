@@ -1,0 +1,3 @@
+execute if score adventure/youve_got_a_friend_in_me wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/youve_got_a_friend_in_me",title:"You’ve Got a Friend in Me",title_color:"green",desc:"Have an Allay deliver items to you",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

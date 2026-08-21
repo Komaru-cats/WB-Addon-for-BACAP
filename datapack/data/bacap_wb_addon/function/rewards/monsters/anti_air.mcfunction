@@ -1,0 +1,3 @@
+execute if score monsters/anti_air wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/anti_air",title:"Anti-Air",title_color:"dark_purple",desc:"Shoot down a phantom with an arrow from 30 blocks away",desc_color:"#C900C7",tab:"Monsters",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

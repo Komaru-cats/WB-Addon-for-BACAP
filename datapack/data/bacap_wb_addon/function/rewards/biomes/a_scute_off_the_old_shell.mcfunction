@@ -1,0 +1,3 @@
+execute if score biomes/a_scute_off_the_old_shell wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/a_scute_off_the_old_shell",title:"A Scute Off the Old Shell",title_color:"green",desc:"Breed two Nautiluses together using fish",desc_color:"#49DB49",tab:"Biomes",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

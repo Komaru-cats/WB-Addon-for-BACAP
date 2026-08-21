@@ -1,0 +1,3 @@
+execute if score biomes/ten_thousand_blocks wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/ten_thousand_blocks",title:"Ten Thousand Blocks",title_color:"#75E1FF", desc:"Travel at least 10,000 blocks from the centre of the world in any direction.\nA journey that long begins with a single step",desc_color:"#63BDD7",tab:"Biomes",type:"add",tier:"custom",custom_tier_blocks:7000000}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

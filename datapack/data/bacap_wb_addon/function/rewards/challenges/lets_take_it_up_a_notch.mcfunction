@@ -1,0 +1,3 @@
+execute if score challenges/lets_take_it_up_a_notch wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/lets_take_it_up_a_notch",title:"Let's take it up a notch",title_color:"#FF2A2A",desc:"Collect 64 Enchanted Golden Apples",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

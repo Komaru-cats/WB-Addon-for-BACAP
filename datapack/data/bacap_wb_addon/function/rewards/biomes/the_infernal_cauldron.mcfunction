@@ -1,0 +1,3 @@
+execute if score biomes/the_infernal_cauldron wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/the_infernal_cauldron",title:"The Infernal Cauldron",title_color:"dark_purple",desc:"Spend a day in a lava cauldron",desc_color:"#C900C7",tab:"Biomes",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

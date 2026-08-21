@@ -1,0 +1,3 @@
+execute if score nether/fool_me_twice wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/fool_me_twice",title:"Fool Me Twice",title_color:"dark_purple",desc:"Completely use up a netherite hoe. Clearly you have chosen... poorly",desc_color:"#C900C7",tab:"Nether",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

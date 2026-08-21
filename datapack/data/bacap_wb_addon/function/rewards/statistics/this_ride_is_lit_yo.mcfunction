@@ -1,0 +1,3 @@
+execute if score statistics/this_ride_is_lit_yo wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"statistics/this_ride_is_lit_yo",title:"This Ride Is Lit, Yo!",title_color:"dark_purple",desc:"Ride 10km on a Strider",desc_color:"#C900C7",tab:"Statistics",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

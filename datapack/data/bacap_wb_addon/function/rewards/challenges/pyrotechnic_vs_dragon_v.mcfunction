@@ -1,0 +1,3 @@
+execute if score challenges/pyrotechnic_vs_dragon_v wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/pyrotechnic_vs_dragon_v",title:"Pyrotechnic vs Dragon V",title_color:"#FF2A2A",desc:"Kill the Ender Dragon using a crossbow with fireworks while wearing a Piglin head, elytra, and golden boots without taking damage and touching the ground",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

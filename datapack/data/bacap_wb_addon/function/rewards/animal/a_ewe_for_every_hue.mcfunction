@@ -1,0 +1,3 @@
+execute if score animal/a_ewe_for_every_hue wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/a_ewe_for_every_hue",title:"An Ewe for Every Hue",title_color:"#75E1FF",desc:"Have every color of a Sheep on a lead",desc_color:"#63BDD7",tab:"Animals",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

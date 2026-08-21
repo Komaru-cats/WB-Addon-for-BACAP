@@ -1,0 +1,3 @@
+execute if score weaponry/the_aquatic_hunter wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/the_aquatic_hunter",title:"The Aquatic Hunter",title_color:"dark_purple",desc:"Hunt all types of aquatic creatures with your trident",desc_color:"#C900C7",tab:"Weaponry",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

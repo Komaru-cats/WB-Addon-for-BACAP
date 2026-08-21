@@ -1,0 +1,3 @@
+execute if score enchanting/a_rather_pointy_fence_post wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/a_rather_pointy_fence_post",title:"A rather pointy fence post",title_color:"dark_purple",desc:"Enchant a wooden sword with Sharpness V. Not really the best weapon, but it could be a minor annoyance to someone",desc_color:"#C900C7",tab:"Enchanting",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score end/you_goat_me_to_an_end wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/you_goat_me_to_an_end",title:"You Goat Me to an End",title_color:"dark_purple",desc:"Die in the End void by getting rammed by a Goat",desc_color:"#C900C7",tab:"The End",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score building/concrete_evidence wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/concrete_evidence",title:"Concrete Evidence",title_color:"green",desc:"Create concrete from concrete powder by dropping it into water",desc_color:"#49DB49",tab:"Building",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

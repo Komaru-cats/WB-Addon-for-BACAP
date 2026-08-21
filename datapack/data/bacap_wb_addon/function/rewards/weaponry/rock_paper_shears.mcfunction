@@ -1,0 +1,3 @@
+execute if score weaponry/rock_paper_shears wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/rock_paper_shears",title:"Rock, Paper, Shears!",title_color:"green",desc:"Beat a zombie at rock, paper, shears",desc_color:"#49DB49",tab:"Weaponry",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

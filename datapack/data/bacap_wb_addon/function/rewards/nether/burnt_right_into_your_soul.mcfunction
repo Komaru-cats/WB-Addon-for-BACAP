@@ -1,0 +1,3 @@
+execute if score nether/burnt_right_into_your_soul wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/burnt_right_into_your_soul",title:"Burnt Right Into Your Soul",title_color:"green",desc:"Get caught on Soul Fire",desc_color:"#49DB49",tab:"Nether",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score animal/lead_the_way wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/lead_the_way",title:"Lead the Way!",title_color:"green",desc:"Craft a Lead using String, then attach it to a mob",desc_color:"#49DB49",tab:"Animals",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

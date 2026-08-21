@@ -1,0 +1,3 @@
+execute if score nether/giant_floating_jellyfish wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/giant_floating_jellyfish",title:"Giant Floating Jellyfish",title_color:"green",desc:"Shoot down a ghast",desc_color:"#49DB49",tab:"Nether",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

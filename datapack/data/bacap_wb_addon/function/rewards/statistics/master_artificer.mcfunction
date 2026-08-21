@@ -1,0 +1,3 @@
+execute if score statistics/master_artificer wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"statistics/master_artificer",title:"Master Artificer",title_color:"dark_purple",desc:"Open a crafting table 500 times",desc_color:"#C900C7",tab:"Statistics",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

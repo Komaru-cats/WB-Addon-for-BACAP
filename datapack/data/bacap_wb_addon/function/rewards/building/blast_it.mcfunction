@@ -1,0 +1,3 @@
+execute if score building/blast_it wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/blast_it",title:"Blast it!",title_color:"#75E1FF",desc:"Upgrade your furnace to a blast furnace using iron and smooth stone for smelting ores quicker",desc_color:"#63BDD7",tab:"Building",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

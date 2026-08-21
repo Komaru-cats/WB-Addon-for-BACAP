@@ -1,0 +1,3 @@
+execute if score bacap/weaponry_milestone wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"bacap/weaponry_milestone",title:"Weaponry Milestone",title_color:"yellow",desc:"Complete every advancement in the Weaponry tab",desc_color:"#E5E74F",tab:"BlazeandCave's Advancements",type:"add",tier:"milestone"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

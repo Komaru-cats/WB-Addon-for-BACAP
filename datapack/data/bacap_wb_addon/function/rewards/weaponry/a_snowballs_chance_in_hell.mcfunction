@@ -1,0 +1,3 @@
+execute if score weaponry/a_snowballs_chance_in_hell wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/a_snowballs_chance_in_hell",title:"A snowball's chance in hell",title_color:"#75E1FF",desc:"Defeat a Blaze using snowballs",desc_color:"#63BDD7",tab:"Weaponry",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

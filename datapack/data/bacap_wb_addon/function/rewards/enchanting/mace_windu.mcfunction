@@ -1,0 +1,3 @@
+execute if score enchanting/mace_windu wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/mace_windu",title:"Mace Windu",title_color:"#75E1FF",desc:"Obtain the Wind Burst enchantment on a Mace",desc_color:"#63BDD7",tab:"Enchanting",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

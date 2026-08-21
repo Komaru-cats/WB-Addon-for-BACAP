@@ -1,0 +1,3 @@
+execute if score adventure/from_under_your_feet wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/from_under_your_feet",title:"From Under Your Feet",title_color:"green",desc:"Throw a Wind Charge at a mob that is standing on top of a trapdoor",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

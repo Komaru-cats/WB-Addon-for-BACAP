@@ -1,0 +1,3 @@
+execute if score adventure/hero_of_the_village wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/hero_of_the_village",title:"Hero of the Village",title_color:"#75E1FF",desc:"Triumph over a full raid for the first time",desc_color:"#63BDD7",tab:"Adventure",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

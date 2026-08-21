@@ -1,0 +1,3 @@
+execute if score redstone/monstrous_sacrifices wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/monstrous_sacrifices",title:"Monstrous Sacrifices",title_color:"dark_purple",desc:"Kill every hostile monster near a Sculk Catalyst",desc_color:"#C900C7",tab:"Redstone",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

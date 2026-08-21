@@ -1,0 +1,3 @@
+execute if score weaponry/dead-eye wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/dead-eye",title:"Dead-Eye",title_color:"dark_purple",desc:"Kill a baby Turtle that is below sea level while you are more than 300 blocks above the world by using Trident",desc_color:"#C900C7",tab:"Weaponry",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score end/off_with_his_head wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/off_with_his_head",title:"Off With His Head!",title_color:"green",desc:"Collect a dragon's head from the bow of an end ship",desc_color:"#49DB49",tab:"The End",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

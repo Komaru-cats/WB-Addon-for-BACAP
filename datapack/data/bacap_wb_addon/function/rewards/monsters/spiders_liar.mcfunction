@@ -1,0 +1,3 @@
+execute if score monsters/spiders_liar wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/spiders_liar",title:"Spider's Lair",title_color:"light_purple",desc:"Find the secret \"Spider Room\" in a Woodland Mansion and stand on the Spider Spawner inside it",desc_color:"#DE4ADC",tab:"Monsters",type:"add",tier:"hidden"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

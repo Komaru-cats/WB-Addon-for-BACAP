@@ -1,0 +1,3 @@
+execute if score nether/those_were_the_days wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/those_were_the_days",title:"Those Were the Days",title_color:"green",desc:"Fight your way into a Bastion Remnant",desc_color:"#49DB49",tab:"Nether",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

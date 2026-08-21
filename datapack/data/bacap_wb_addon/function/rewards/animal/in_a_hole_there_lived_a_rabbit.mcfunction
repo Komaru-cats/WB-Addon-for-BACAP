@@ -1,0 +1,3 @@
+execute if score animal/in_a_hole_there_lived_a_rabbit wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/in_a_hole_there_lived_a_rabbit",title:"In a hole there lived a Rabbit",title_color:"#75E1FF",desc:"Collect a stack of raw rabbit and rabbit hide",desc_color:"#63BDD7",tab:"Animals",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

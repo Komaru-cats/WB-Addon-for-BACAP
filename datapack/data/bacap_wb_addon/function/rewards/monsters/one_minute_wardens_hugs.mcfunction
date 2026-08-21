@@ -1,0 +1,3 @@
+execute if score monsters/one_minute_wardens_hugs wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/one_minute_wardens_hugs",title:"One Minute Warden's Hugs",title_color:"dark_purple",desc:"Stay within 5 blocks of a Warden for 1 minute",desc_color:"#C900C7",tab:"Monsters",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

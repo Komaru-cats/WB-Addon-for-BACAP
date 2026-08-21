@@ -1,0 +1,3 @@
+execute if score adventure/filthy_stinkin_rich wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/filthy_stinkin_rich",title:"Filthy Stinkin' Rich",title_color:"dark_purple",desc:"Make 64 emerald blocks",desc_color:"#C900C7",tab:"Adventure",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

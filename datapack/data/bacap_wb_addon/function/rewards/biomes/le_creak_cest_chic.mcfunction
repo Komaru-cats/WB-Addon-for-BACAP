@@ -1,0 +1,3 @@
+execute if score biomes/le_creak_cest_chic wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/le_creak_cest_chic",title:"Le creak, c'est chic",title_color:"dark_purple",desc:"Place fifty Creaking Hearts and inundate yourself with an absolute nightmare",desc_color:"#C900C7",tab:"Biomes",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

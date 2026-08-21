@@ -1,0 +1,3 @@
+execute if score potion/gas_bomb wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"potion/gas_bomb",title:"Gas Bomb",title_color:"dark_purple",desc:"Ignite a Creeper of each possible effect using Flint and Steel",desc_color:"#C900C7",tab:"Potions",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

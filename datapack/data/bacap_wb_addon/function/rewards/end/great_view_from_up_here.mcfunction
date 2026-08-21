@@ -1,0 +1,3 @@
+execute if score end/great_view_from_up_here wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/great_view_from_up_here",title:"Great View From Up Here",title_color:"dark_purple",desc:"Levitate up a distance of 50 metres",desc_color:"#C900C7",tab:"The End",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

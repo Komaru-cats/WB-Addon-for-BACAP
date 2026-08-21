@@ -1,0 +1,3 @@
+execute if score building/master_logger wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/master_logger",title:"Master Logger",title_color:"dark_purple",desc:"Cut down a full stack of logs and stems of all types",desc_color:"#C900C7",tab:"Building",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

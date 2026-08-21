@@ -1,0 +1,3 @@
+execute if score enchanting/this_name_sounds_cooler wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/this_name_sounds_cooler",title:"This name sounds cooler",title_color:"green",desc:"Name your Diamond Sword 'Diamond Edge'",desc_color:"#49DB49",tab:"Enchanting",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score nether/light_show wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/light_show",title:"Light Show",title_color:"green",desc:"Place Stained Glass directly on top of a Beacon to change the colour of its beam",desc_color:"#49DB49",tab:"Nether",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

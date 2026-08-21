@@ -1,0 +1,3 @@
+execute if score mining/bottom_to_top wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/bottom_to_top",title:"Bottom to Top",title_color:"dark_purple",desc:"Place every cave block at the very top of the world",desc_color:"#C900C7",tab:"Mining",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

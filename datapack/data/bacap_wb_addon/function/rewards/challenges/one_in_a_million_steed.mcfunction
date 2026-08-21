@@ -1,0 +1,3 @@
+execute if score challenges/one_in_a_million_steed wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/one_in_a_million_steed",title:"One in a Million Steed",title_color:"#FF2A2A",desc:"Ride a Horse that has more than 25 health points, moves faster than 13 blocks per second and jumps more than 4 blocks",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

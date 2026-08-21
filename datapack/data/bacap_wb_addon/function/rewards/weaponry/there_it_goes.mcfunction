@@ -1,0 +1,3 @@
+execute if score weaponry/there_it_goes wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/there_it_goes",title:"There it goes…",title_color:"dark_purple",desc:"Kill a mob at the bottom of the world from the build limit using any kind of projectile",desc_color:"#C900C7",tab:"Weaponry",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

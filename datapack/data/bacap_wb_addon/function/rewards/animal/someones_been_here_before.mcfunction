@@ -1,0 +1,3 @@
+execute if score animal/someones_been_here_before wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/someones_been_here_before",title:"Someone's been here before...",title_color:"#75E1FF",desc:"Fish out a ratty old pair of boots",desc_color:"#63BDD7",tab:"Animals",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

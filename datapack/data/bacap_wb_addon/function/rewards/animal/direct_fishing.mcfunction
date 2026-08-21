@@ -1,0 +1,3 @@
+execute if score animal/direct_fishing wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/direct_fishing",title:"Direct Fishing",title_color:"green",desc:"Catch a fish by directly skewering it with a sword",desc_color:"#49DB49",tab:"Animals",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

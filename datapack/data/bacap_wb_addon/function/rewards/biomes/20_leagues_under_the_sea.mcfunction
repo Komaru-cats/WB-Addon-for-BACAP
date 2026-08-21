@@ -1,0 +1,3 @@
+execute if score biomes/20_leagues_under_the_sea wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/20_leagues_under_the_sea",title:"20 Leagues Under the Sea",title_color:"#75E1FF",desc:"Ride a Nautilus below y-level -20 in the Overworld",desc_color:"#63BDD7",tab:"Biomes",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

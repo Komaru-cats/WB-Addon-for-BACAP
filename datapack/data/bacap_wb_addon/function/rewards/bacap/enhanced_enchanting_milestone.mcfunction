@@ -1,0 +1,3 @@
+execute if score bacap/enhanced_enchanting_milestone wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"bacap/enhanced_enchanting_milestone",title:"Enh. Enchanting Milestone",title_color:"yellow",desc:"Complete every Enhanced Discoveries advancement in the Enchanting tab",desc_color:"#E5E74F",tab:"Enhanced Discoveries",type:"add",tier:"milestone"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

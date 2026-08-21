@@ -1,0 +1,3 @@
+execute if score end/no_dont_let_me_leave_murph wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/no_dont_let_me_leave_murph",title:"No! Don't let me leave, Murph!",title_color:"dark_purple", desc:"Travel so far into the End dimension you might as well be on another planet",desc_color:"#C900C7",tab:"The End",type:"add",tier:"custom",custom_tier_blocks:7000000}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

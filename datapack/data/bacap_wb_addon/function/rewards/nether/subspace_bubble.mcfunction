@@ -1,0 +1,3 @@
+execute if score nether/subspace_bubble wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/subspace_bubble",title:"Subspace Bubble",title_color:"dark_purple",desc:"Use the Nether to travel at least 7km in the Overworld",desc_color:"#C900C7",tab:"Nether",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

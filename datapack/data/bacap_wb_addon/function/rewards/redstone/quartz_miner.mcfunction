@@ -1,0 +1,3 @@
+execute if score redstone/quartz_miner wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/quartz_miner",title:"Quartz Miner",title_color:"#75E1FF",desc:"Mine enough nether quartz to craft a stack of quartz blocks",desc_color:"#63BDD7",tab:"Redstone",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

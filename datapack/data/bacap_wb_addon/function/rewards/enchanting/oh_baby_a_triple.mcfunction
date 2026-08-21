@@ -1,0 +1,3 @@
+execute if score enchanting/oh_baby_a_triple wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/oh_baby_a_triple",title:"Oh baby a triple!",title_color:"dark_purple",desc:"Kill three mobs at the same time using a Multishot Crossbow from at least 30 blocks away",desc_color:"#C900C7",tab:"Enchanting",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,0 +1,3 @@
+execute if score end/dragon_vs_dragon wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/dragon_vs_dragon",title:"Dragon vs Dragon",title_color:"#75E1FF",desc:"Kill the Ender Dragon while wearing a Dragon Head",desc_color:"#63BDD7",tab:"The End",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

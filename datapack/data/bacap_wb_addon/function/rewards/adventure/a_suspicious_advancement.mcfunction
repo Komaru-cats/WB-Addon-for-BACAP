@@ -1,0 +1,3 @@
+execute if score adventure/a_suspicious_advancement wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/a_suspicious_advancement",title:"A Suspicious Advancement",title_color:"#75E1FF",desc:"Obtain a block of Suspicious Sand or Suspicious Gravel",desc_color:"#63BDD7",tab:"Adventure",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

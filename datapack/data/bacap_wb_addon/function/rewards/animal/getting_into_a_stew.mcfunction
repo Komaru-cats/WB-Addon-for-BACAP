@@ -1,0 +1,3 @@
+execute if score animal/getting_into_a_stew wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/getting_into_a_stew",title:"Getting Into a Stew",title_color:"green",desc:"Make and eat some rabbit stew",desc_color:"#49DB49",tab:"Animals",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

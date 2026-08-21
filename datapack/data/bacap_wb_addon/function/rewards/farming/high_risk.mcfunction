@@ -1,0 +1,3 @@
+execute if score farming/high_risk wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"farming/high_risk",title:"High Risk",title_color:"#75E1FF",desc:"Eat a golden carrot and golden apple while looking at the Piglin",desc_color:"#63BDD7",tab:"Farming",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

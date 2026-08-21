@@ -1,0 +1,3 @@
+execute if score weaponry/mob_kabob wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/mob_kabob",title:"Mob Kabob",title_color:"#75E1FF",desc:"Hit five mobs in the same charge attack using a Spear",desc_color:"#63BDD7",tab:"Weaponry",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

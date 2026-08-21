@@ -1,0 +1,3 @@
+execute if score statistics/true_submarine wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"statistics/true_submarine",title:"True Submarine",title_color:"light_purple",desc:"Ride 125km on a Nautilus",desc_color:"#DE4ADC",tab:"Statistics",type:"add",tier:"hidden"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

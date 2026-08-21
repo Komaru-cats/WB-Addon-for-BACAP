@@ -1,0 +1,3 @@
+execute if score potion/trial_potions wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"potion/trial_potions",title:"Trial Potions",title_color:"dark_purple",desc:"Be under the effects of Trial Omen, Oozing, Infested, Wind Charged and Weaving at the same time",desc_color:"#C900C7",tab:"Potions",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

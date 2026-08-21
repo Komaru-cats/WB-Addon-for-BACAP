@@ -1,0 +1,3 @@
+execute if score redstone/the_block_of_eternal_screaming wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/the_block_of_eternal_screaming",title:"The Block of Eternal Screaming",title_color:"#75E1FF",desc:"Use Silk Touch to pick up a Sculk Shrieker",desc_color:"#63BDD7",tab:"Redstone",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

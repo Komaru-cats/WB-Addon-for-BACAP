@@ -1,0 +1,3 @@
+execute if score enchanting/silent_but_deadly wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/silent_but_deadly",title:"Silent But Deadly",title_color:"dark_purple",desc:"Sneak and sprint on sculk with Speed II while wearing Swift Sneak III leggings. Try saying that six times swiftly",desc_color:"#C900C7",tab:"Enchanting",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

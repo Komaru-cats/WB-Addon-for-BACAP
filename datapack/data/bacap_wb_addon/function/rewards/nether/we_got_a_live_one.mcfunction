@@ -1,0 +1,3 @@
+execute if score nether/we_got_a_live_one wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/we_got_a_live_one",title:"We Got a Live One!",title_color:"#75E1FF",desc:"Bring a Piglin into the Overworld then spare it from an eternity of zombification",desc_color:"#63BDD7",tab:"Nether",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

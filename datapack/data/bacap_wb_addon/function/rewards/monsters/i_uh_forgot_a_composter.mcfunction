@@ -1,0 +1,3 @@
+execute if score monsters/i_uh_forgot_a_composter wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/i_uh_forgot_a_composter",title:"I Uh... Forgot a Composter",title_color:"dark_purple",desc:"Be near 20 Ravagers (have them all within 32 blocks of you)",desc_color:"#C900C7",tab:"Monsters",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

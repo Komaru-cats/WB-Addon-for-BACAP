@@ -1,0 +1,3 @@
+execute if score farming/one_course_meal wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"farming/one_course_meal",title:"One-course meal",title_color:"green",desc:"Use bone meal to grow a sapling into a tree",desc_color:"#49DB49",tab:"Farming",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

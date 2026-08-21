@@ -1,0 +1,3 @@
+execute if score adventure/birthday_song wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/birthday_song",title:"Birthday Song",title_color:"#75E1FF",desc:"Have an Allay drop a cake at a note block",desc_color:"#63BDD7",tab:"Adventure",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

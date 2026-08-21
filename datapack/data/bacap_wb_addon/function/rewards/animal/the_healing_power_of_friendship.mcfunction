@@ -1,0 +1,3 @@
+execute if score animal/the_healing_power_of_friendship wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/the_healing_power_of_friendship",title:"The Healing Power of Friendship",title_color:"green",desc:"Team up with an Axolotl and win a fight",desc_color:"#49DB49",tab:"Animals",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

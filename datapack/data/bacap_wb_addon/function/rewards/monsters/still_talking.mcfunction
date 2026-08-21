@@ -1,0 +1,3 @@
+execute if score monsters/still_talking wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/still_talking",title:"Still Talking!",title_color:"dark_purple",desc:"Blow up a zombie with a charged creeper to get a zombie head",desc_color:"#C900C7",tab:"Monsters",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

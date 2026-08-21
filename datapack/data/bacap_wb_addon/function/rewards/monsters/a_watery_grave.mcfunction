@@ -1,0 +1,3 @@
+execute if score monsters/a_watery_grave wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/a_watery_grave",title:"A Watery Grave",title_color:"green",desc:"Defeat a drowned in the briny depths. ",desc_color:"#49DB49",tab:"Monsters",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

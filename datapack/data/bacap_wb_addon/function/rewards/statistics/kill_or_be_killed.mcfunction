@@ -1,0 +1,3 @@
+execute if score statistics/kill_or_be_killed wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"statistics/kill_or_be_killed",title:"Kill or be Killed",title_color:"dark_purple",desc:"Defeat 25,000 mobs",desc_color:"#C900C7",tab:"Statistics",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

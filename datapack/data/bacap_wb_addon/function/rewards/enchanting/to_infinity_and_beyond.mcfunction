@@ -1,0 +1,3 @@
+execute if score enchanting/to_infinity_and_beyond wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/to_infinity_and_beyond",title:"To Infinity And Beyond!",title_color:"#75E1FF",desc:"Obtain Infinity on a bow",desc_color:"#63BDD7",tab:"Enchanting",type:"add",tier:"goal"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

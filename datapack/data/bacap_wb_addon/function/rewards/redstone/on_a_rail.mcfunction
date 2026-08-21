@@ -1,0 +1,3 @@
+execute if score redstone/on_a_rail wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/on_a_rail",title:"On A Rail",title_color:"dark_purple",desc:"Travel by Minecart in a straight line to at least 1 km from where you started",desc_color:"#C900C7",tab:"Redstone",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

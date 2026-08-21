@@ -1,0 +1,3 @@
+execute if score animal/horse_armorer wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/horse_armorer",title:"Horse Armorer",title_color:"green",desc:"Make horse armor out of dead horses (No, joking, any leather will do)",desc_color:"#49DB49",tab:"Animals",type:"add",tier:"task"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

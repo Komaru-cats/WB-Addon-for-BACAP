@@ -1,0 +1,3 @@
+execute if score weaponry/multiclassed wb matches 1 run return 0
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/multiclassed",title:"Multiclassed",title_color:"dark_purple",desc:"Hit a mob with every type of weapon",desc_color:"#C900C7",tab:"Weaponry",type:"add",tier:"challenge"}
+function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv
