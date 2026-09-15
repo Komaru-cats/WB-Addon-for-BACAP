@@ -25,9 +25,6 @@ Allows you to always see the current world size and visually track the ongoing e
 - Reset tier settings to their default values.
 - View your current reward settings.
 
-### Scoreboard Settings
-Allows you to display a scoreboard tracking exactly how many blocks each player has contributed to the world expansion by completing advancements (recommended for multiplayer).
-
 # Installation process
 - Download datapack for your version of minecraft
 - For a new world: You can click the "Data Packs" option when creating a new world and select this datapack.
