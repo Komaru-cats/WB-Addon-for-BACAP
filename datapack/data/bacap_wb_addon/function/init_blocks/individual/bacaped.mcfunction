@@ -237,11 +237,11 @@ scoreboard players set animal/you_lead_ill_follow wb_adv_blocks 30
 scoreboard players set bacap/advancement_legend wb_adv_blocks 59999968
 scoreboard players set bacap/adventure_milestone wb_adv_blocks 80000
 scoreboard players set bacap/animal_milestone wb_adv_blocks 60000
-scoreboard players set bacap/biomes_milestone wb_adv_blocks 10000000
+scoreboard players set bacap/biomes_milestone wb_adv_blocks 20000000
 scoreboard players set bacap/building_milestone wb_adv_blocks 30000
 scoreboard players set bacap/challenges_milestone wb_adv_blocks 200000000
 scoreboard players set bacap/enchanting_milestone wb_adv_blocks 35000
-scoreboard players set bacap/end_milestone wb_adv_blocks 10000000
+scoreboard players set bacap/end_milestone wb_adv_blocks 20000000
 scoreboard players set bacap/farming_milestone wb_adv_blocks 60000
 scoreboard players set bacap/getting_wood wb_adv_blocks 5
 scoreboard players set bacap/mining_milestone wb_adv_blocks 70000
@@ -478,7 +478,7 @@ scoreboard players set challenges/stack_all_the_blocks wb_adv_blocks 30000
 scoreboard players set challenges/stack_all_the_items wb_adv_blocks 45000
 scoreboard players set challenges/stockbroker wb_adv_blocks 18000
 scoreboard players set challenges/telescopic wb_adv_blocks 8000
-scoreboard players set challenges/the_devils_distance wb_adv_blocks 40000000
+scoreboard players set challenges/the_devils_distance wb_adv_blocks 50000000
 scoreboard players set challenges/the_perfect_run wb_adv_blocks 20000
 scoreboard players set challenges/the_world_is_ending wb_adv_blocks 1000
 scoreboard players set challenges/ultimate_enchanter wb_adv_blocks 18000
@@ -1349,7 +1349,7 @@ scoreboard players set bacap/enhanced_challenges_milestone wb_adv_blocks 300000
 scoreboard players set bacap/enhanced_enchanting_milestone wb_adv_blocks 2000
 scoreboard players set bacap/enhanced_end_milestone wb_adv_blocks 1000
 scoreboard players set bacap/enhanced_farming_milestone wb_adv_blocks 2500
-scoreboard players set bacap/enhanced_legend wb_adv_blocks 40000000
+scoreboard players set bacap/enhanced_legend wb_adv_blocks 50000000
 scoreboard players set bacap/enhanced_mining_milestone wb_adv_blocks 4500
 scoreboard players set bacap/enhanced_monsters_milestone wb_adv_blocks 4500
 scoreboard players set bacap/enhanced_nether_milestone wb_adv_blocks 10000000
@@ -1428,7 +1428,7 @@ scoreboard players set challenges/sandwich wb_adv_blocks 2500
 scoreboard players set challenges/shield_of_achilles wb_adv_blocks 500
 scoreboard players set challenges/shopaholic wb_adv_blocks 3000
 scoreboard players set challenges/show_the_nether_to_a_silverfish wb_adv_blocks 3500
-scoreboard players set challenges/silence_is_loud_here wb_adv_blocks 40000000
+scoreboard players set challenges/silence_is_loud_here wb_adv_blocks 0
 scoreboard players set challenges/so_bright wb_adv_blocks 22000
 scoreboard players set challenges/star_fisherman wb_adv_blocks 1000
 scoreboard players set challenges/the_apocalyptic_decalogy wb_adv_blocks 55000

@@ -1,3 +1,3 @@
 execute if score challenges/what_a_stupid_purchase wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/what_a_stupid_purchase",title:"What a Stupid Purchase",title_color:"light_purple",desc:"Buy pointed dripstone from a Wandering Trader in dripstone caves",desc_color:"#DE4ADC",tab:"Super Challenges",type:"add",tier:"hidden"}
+data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/what_a_stupid_purchase",title:"What a Stupid Purchase",title_color:"light_purple",desc:"Buy pointed dripstone or sulfur spike from a Wandering Trader in its native caves",desc_color:"#DE4ADC",tab:"Super Challenges",type:"add",tier:"hidden"}
 function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv
