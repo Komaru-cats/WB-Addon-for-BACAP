@@ -1,3 +1,0 @@
-execute if score mining/lodes_of_applications wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/lodes_of_applications",title:"Lodes of Applications",title_color:"#75E1FF",desc:"Create a Lodestone Compass in all three dimensions",desc_color:"#63BDD7",tab:"Mining",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

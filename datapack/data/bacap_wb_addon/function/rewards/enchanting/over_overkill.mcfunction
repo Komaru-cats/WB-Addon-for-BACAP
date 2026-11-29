@@ -1,3 +1,0 @@
-execute if score enchanting/over_overkill wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/over_overkill",title:"Over-Overkill",title_color:"dark_purple",desc:"Deal sixteen hearts of damage in a single melee blow without using a Mace or a Spear's charge attack",desc_color:"#C900C7",tab:"Enchanting",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

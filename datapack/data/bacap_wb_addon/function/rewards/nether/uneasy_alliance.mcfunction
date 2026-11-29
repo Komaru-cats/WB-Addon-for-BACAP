@@ -1,3 +1,0 @@
-execute if score nether/uneasy_alliance wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/uneasy_alliance",title:"Uneasy Alliance",title_color:"dark_purple",desc:"Rescue a Ghast from the Nether, bring it safely home to the Overworld... and then kill it",desc_color:"#C900C7",tab:"Nether",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

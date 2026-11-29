@@ -1,3 +1,0 @@
-execute if score nether/the_struggle_nether_ends wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/the_struggle_nether_ends",title:"The Struggle Nether Ends",title_color:"dark_purple",desc:"Place one of every nether block in The End",desc_color:"#C900C7",tab:"Nether",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

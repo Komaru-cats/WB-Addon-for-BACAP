@@ -1,3 +1,0 @@
-execute if score mining/death_pointer wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/death_pointer",title:"Death Pointer",title_color:"#75E1FF",desc:"Using Echo Shards found in Ancient Cities, craft a Recovery Compass",desc_color:"#63BDD7",tab:"Mining",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

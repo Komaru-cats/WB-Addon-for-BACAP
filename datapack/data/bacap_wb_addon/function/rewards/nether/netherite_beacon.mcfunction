@@ -1,3 +1,0 @@
-execute if score nether/netherite_beacon wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/netherite_beacon",title:"Netherite Beacon!",title_color:"light_purple",desc:"Create a full power beacon that consists entirely of netherite blocks",desc_color:"#DE4ADC",tab:"Nether",type:"add",tier:"hidden"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

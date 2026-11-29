@@ -1,3 +1,0 @@
-execute if score statistics/master_fisherman wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"statistics/master_fisherman",title:"Master Fisherman",title_color:"light_purple",desc:"Catch 500 fish with a fishing rod",desc_color:"#DE4ADC",tab:"Statistics",type:"add",tier:"hidden"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

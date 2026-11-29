@@ -1,3 +1,0 @@
-execute if score monsters/captain_etho wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/captain_etho",title:"Captain Etho",title_color:"dark_purple",desc:"Defeat a Drowned that is holding both a nautilus shell and a trident",desc_color:"#C900C7",tab:"Monsters",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

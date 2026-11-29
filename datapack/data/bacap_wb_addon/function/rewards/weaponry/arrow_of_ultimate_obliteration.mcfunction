@@ -1,3 +1,0 @@
-execute if score weaponry/arrow_of_ultimate_obliteration wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/arrow_of_ultimate_obliteration",title:"Arrow of Ultimate Obliteration",title_color:"dark_purple",desc:"Plow into a mob with the charge attack of a Spear while flying at a speed of at least 70 blocks per second",desc_color:"#C900C7",tab:"Weaponry",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

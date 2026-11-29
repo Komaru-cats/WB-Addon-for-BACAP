@@ -1,3 +1,0 @@
-execute if score potion/a_much_more_doable_challenge wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"potion/a_much_more_doable_challenge",title:"A Much More Doable Challenge",title_color:"dark_purple",desc:"Get all the effects possible during your life (not all at the same time)",desc_color:"#C900C7",tab:"Potions",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

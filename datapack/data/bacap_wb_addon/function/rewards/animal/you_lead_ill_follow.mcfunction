@@ -1,3 +1,0 @@
-execute if score animal/you_lead_ill_follow wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/you_lead_ill_follow",title:"You Lead, I'll Follow",title_color:"green",desc:"Attach a lead to a llama to form a llama caravan",desc_color:"#49DB49",tab:"Animals",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

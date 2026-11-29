@@ -1,3 +1,0 @@
-execute if score weaponry/snowball_fight wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/snowball_fight",title:"Snowball Fight",title_color:"green",desc:"The spirit of Christmas... quickly drowned out by a battle",desc_color:"#49DB49",tab:"Weaponry",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score nether/this_ones_mine wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/this_ones_mine",title:"This One’s Mine!",title_color:"#75E1FF",desc:"Kill a Zombified Piglin that is riding a Strider and take its steed",desc_color:"#63BDD7",tab:"Nether",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

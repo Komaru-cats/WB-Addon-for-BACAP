@@ -1,3 +1,0 @@
-execute if score mining/complete_orellection wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/complete_orellection",title:"Complete Orellection",title_color:"light_purple",desc:"Mine a stack of raw deepslate emerald ore",desc_color:"#DE4ADC",tab:"Mining",type:"add",tier:"hidden"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

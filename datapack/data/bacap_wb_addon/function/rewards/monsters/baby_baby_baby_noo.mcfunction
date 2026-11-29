@@ -1,3 +1,0 @@
-execute if score monsters/baby_baby_baby_noo wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/baby_baby_baby_noo",title:"Baby, baby, baby noo!!",title_color:"#75E1FF",desc:"Kill one of each of a baby zombie, zombie villager, husk, drowned and zombie pigman",desc_color:"#63BDD7",tab:"Monsters",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

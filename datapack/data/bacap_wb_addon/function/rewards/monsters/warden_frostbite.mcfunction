@@ -1,3 +1,0 @@
-execute if score monsters/warden_frostbite wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/warden_frostbite",title:"Warden Frostbite",title_color:"dark_purple",desc:"Bring a Warden to the surface of a snowy plains biome and kill it",desc_color:"#C900C7",tab:"Monsters",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

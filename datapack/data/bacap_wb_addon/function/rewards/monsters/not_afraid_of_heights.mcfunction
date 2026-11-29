@@ -1,3 +1,0 @@
-execute if score monsters/not_afraid_of_heights wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/not_afraid_of_heights",title:"Not Afraid of Heights",title_color:"dark_purple",desc:"Bring a Warden to world height. It can’t be afraid of heights if it can’t see",desc_color:"#C900C7",tab:"Monsters",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

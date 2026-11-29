@@ -1,3 +1,0 @@
-execute if score biomes/adventuring_time wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/adventuring_time",title:"Adventuring Time",title_color:"dark_purple",desc:"Discover each type of surface biome in the Overworld",desc_color:"#C900C7",tab:"Biomes",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

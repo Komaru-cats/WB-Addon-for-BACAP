@@ -1,3 +1,0 @@
-execute if score mining/youll_never_take_me_alive_copper wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/youll_never_take_me_alive_copper",title:"Coppers and Robbers",title_color:"green",desc:"Smelt a Copper Ingot",desc_color:"#49DB49",tab:"Mining",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score potion/imbued_projectiles wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"potion/imbued_projectiles",title:"Imbued Projectiles",title_color:"green",desc:"Craft some Tipped Arrows using arrows and a Lingering Potion",desc_color:"#49DB49",tab:"Potions",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

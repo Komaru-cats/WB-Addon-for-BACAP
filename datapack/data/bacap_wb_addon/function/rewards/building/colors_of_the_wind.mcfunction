@@ -1,3 +1,0 @@
-execute if score building/colors_of_the_wind wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/colors_of_the_wind",title:"Colors of the Wind",title_color:"#75E1FF",desc:"Dye a sign with each color of dye",desc_color:"#63BDD7",tab:"Building",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

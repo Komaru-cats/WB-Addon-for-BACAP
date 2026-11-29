@@ -1,3 +1,0 @@
-execute if score nether/withering_depths wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/withering_depths",title:"Withering Depths",title_color:"dark_purple",desc:"Summon and kill the Wither in an ancient city",desc_color:"#C900C7",tab:"Nether",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

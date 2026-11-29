@@ -1,3 +1,0 @@
-execute if score redstone/master_engineer wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/master_engineer",title:"Master Engineer",title_color:"dark_purple",desc:"Craft a stack of all types of redstone component",desc_color:"#C900C7",tab:"Redstone",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

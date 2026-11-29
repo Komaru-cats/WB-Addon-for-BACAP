@@ -1,3 +1,0 @@
-execute if score biomes/boaty_mcboatface wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/boaty_mcboatface",title:"Boaty McBoatface",title_color:"green",desc:"Craft and ride a boat to sail on the high seas",desc_color:"#49DB49",tab:"Biomes",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

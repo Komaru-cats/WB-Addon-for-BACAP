@@ -1,3 +1,0 @@
-execute if score challenges/dragon_vs_warden_vi wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/dragon_vs_warden_vi",title:"Dragon vs Warden VI",title_color:"#FF2A2A",desc:"Kill a Warden while holding Dragon's Breath in the main hand and Ender Pearl in the offhand wearing Dragon Head, Elytra and Black Leather Pants and Boots with Netherite Eye armor trim with Slow Falling effect applied from the moment of the summoning the Warden and without other players within a 64 block radius during all the fight",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

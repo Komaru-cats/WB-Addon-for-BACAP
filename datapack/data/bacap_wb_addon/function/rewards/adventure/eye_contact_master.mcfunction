@@ -1,3 +1,0 @@
-execute if score adventure/eye_contact_master wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/eye_contact_master",title:"Eye Contact Master",title_color:"#75E1FF",desc:"Look at an Enderman very closely using a Spyglass",desc_color:"#63BDD7",tab:"Adventure",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

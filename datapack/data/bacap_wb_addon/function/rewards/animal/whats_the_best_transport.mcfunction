@@ -1,3 +1,0 @@
-execute if score animal/whats_the_best_transport wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/whats_the_best_transport",title:"What's the Best Transport?",title_color:"dark_purple",desc:"Be near every type of transport",desc_color:"#C900C7",tab:"Animals",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

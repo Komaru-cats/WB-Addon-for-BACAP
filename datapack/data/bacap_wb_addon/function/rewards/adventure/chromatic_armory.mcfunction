@@ -1,3 +1,0 @@
-execute if score adventure/chromatic_armory wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/chromatic_armory",title:"Chromatic Armory",title_color:"#75E1FF",desc:"Trim pieces of armor with all types of materials",desc_color:"#63BDD7",tab:"Adventure",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score statistics/navigator_of_the_infinite_waters wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"statistics/navigator_of_the_infinite_waters",title:"Navigator of the Infinite Waters",title_color:"light_purple",desc:"Sail 250km in a boat",desc_color:"#DE4ADC",tab:"Statistics",type:"add",tier:"hidden"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score monsters/jockey_jamboree wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/jockey_jamboree",title:"Jockey Jamboree",title_color:"light_purple",desc:"Unite every kind of jockey mob in one place",desc_color:"#DE4ADC",tab:"Monsters",type:"add",tier:"hidden"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

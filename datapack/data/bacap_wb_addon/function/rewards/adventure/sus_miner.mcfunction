@@ -1,3 +1,0 @@
-execute if score adventure/sus_miner wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/sus_miner",title:"Sus Miner",title_color:"green",desc:"Break 1 suspicious sand or gravel (break without brush)",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score building/locked_and_loaded wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/locked_and_loaded",title:"Locked and Loaded",title_color:"#75E1FF",desc:"Swap your entire hotbar of items with a trio of powered Shelves",desc_color:"#63BDD7",tab:"Building",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

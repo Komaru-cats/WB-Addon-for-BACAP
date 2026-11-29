@@ -1,3 +1,0 @@
-execute if score building/spawn_camping wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/spawn_camping",title:"Spawn Camping",title_color:"#75E1FF",desc:"Travel close to 0,0 coordinates and place down a campfire",desc_color:"#63BDD7",tab:"Building",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

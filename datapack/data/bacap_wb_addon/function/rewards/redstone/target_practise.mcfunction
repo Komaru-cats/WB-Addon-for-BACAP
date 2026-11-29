@@ -1,3 +1,0 @@
-execute if score redstone/target_practise wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/target_practise",title:"Target Practise",title_color:"#75E1FF",desc:"Hit a Target with all types of projectiles",desc_color:"#63BDD7",tab:"Redstone",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

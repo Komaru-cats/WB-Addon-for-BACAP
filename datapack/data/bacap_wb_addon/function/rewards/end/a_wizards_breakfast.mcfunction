@@ -1,3 +1,0 @@
-execute if score end/a_wizards_breakfast wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/a_wizards_breakfast",title:"A Wizard’s Breakfast",title_color:"dark_purple",desc:"Eat a stack of Chorus Fruit in one go",desc_color:"#C900C7",tab:"The End",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

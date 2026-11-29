@@ -1,3 +1,0 @@
-execute if score end/im_coming_back_murph wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/im_coming_back_murph",title:"I'm Coming Back, Murph!",title_color:"#75E1FF", desc:"Travel far into the End dimension",desc_color:"#63BDD7",tab:"The End",type:"add",tier:"custom",custom_tier_blocks:7000000}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

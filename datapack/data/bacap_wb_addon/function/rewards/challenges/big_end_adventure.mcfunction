@@ -1,3 +1,0 @@
-execute if score challenges/big_end_adventure wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/big_end_adventure",title:"Big End Adventure",title_color:"#FF2A2A",desc:"Kill the Ender Dragon and discover all the biomes and structures in the End without dismounting from the Strider",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

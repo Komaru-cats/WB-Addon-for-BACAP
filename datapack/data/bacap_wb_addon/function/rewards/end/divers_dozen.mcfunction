@@ -1,3 +1,0 @@
-execute if score end/divers_dozen wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/divers_dozen",title:"Diver's Dozen",title_color:"dark_purple",desc:"Kill 12 mobs while airborne using Elytra. Stopping flight or touching liquid will reset your progress",desc_color:"#C900C7",tab:"The End",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score redstone/vibe_check wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/vibe_check",title:"Vibe Check",title_color:"green",desc:"Use Silk Touch to pick up a Sculk Sensor or find one among Ancient City treasure",desc_color:"#49DB49",tab:"Redstone",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

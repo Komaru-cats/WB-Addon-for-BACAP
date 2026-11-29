@@ -1,3 +1,0 @@
-execute if score animal/turtle_bowl wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/turtle_bowl",title:"Turtle Bowl",title_color:"dark_purple",desc:"Kill the Turtle with lightning to get a bowl",desc_color:"#C900C7",tab:"Animals",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

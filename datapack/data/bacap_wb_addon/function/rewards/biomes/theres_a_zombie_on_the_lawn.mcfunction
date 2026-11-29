@@ -1,3 +1,0 @@
-execute if score biomes/theres_a_zombie_on_the_lawn wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/theres_a_zombie_on_the_lawn",title:"There's a zombie on the lawn",title_color:"green",desc:"Find a sunflower plains",desc_color:"#49DB49",tab:"Biomes",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

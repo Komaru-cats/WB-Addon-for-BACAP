@@ -1,3 +1,0 @@
-execute if score potion/jump_for_joy wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"potion/jump_for_joy",title:"Jump for Joy",title_color:"dark_purple",desc:"Kill every jumping mob while both you and it have the jump boost effect",desc_color:"#C900C7",tab:"Potions",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

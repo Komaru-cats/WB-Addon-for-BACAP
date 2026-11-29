@@ -1,3 +1,0 @@
-execute if score potion/final_shout wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"potion/final_shout",title:"Final Shout",title_color:"#75E1FF",desc:"Kill a mob that has the Wind Charged, Weaving and Oozing effects",desc_color:"#63BDD7",tab:"Potions",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

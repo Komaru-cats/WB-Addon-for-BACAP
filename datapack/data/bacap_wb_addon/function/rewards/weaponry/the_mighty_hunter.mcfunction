@@ -1,3 +1,0 @@
-execute if score weaponry/the_mighty_hunter wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/the_mighty_hunter",title:"The Mighty Hunter",title_color:"dark_purple",desc:"Hunt all types of land animals with your bow",desc_color:"#C900C7",tab:"Weaponry",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

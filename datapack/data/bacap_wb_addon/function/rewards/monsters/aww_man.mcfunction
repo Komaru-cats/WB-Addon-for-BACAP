@@ -1,3 +1,0 @@
-execute if score monsters/aww_man wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/aww_man",title:"Aww man!",title_color:"green",desc:"That was a nice life you had. Shame it had to end at this time time time",desc_color:"#49DB49",tab:"Monsters",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

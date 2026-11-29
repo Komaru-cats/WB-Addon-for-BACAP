@@ -1,3 +1,0 @@
-execute if score mining/lucky_break wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/lucky_break",title:"Lucky Break",title_color:"#75E1FF",desc:"Survive a long fall with just a sliver of health remaining",desc_color:"#63BDD7",tab:"Mining",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

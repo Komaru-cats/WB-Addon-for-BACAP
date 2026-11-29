@@ -1,3 +1,0 @@
-execute if score potion/stayin_frosty wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"potion/stayin_frosty",title:"Stayin' Frosty",title_color:"green",desc:"Swim in lava while having the Fire Resistance effect",desc_color:"#49DB49",tab:"Potions",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

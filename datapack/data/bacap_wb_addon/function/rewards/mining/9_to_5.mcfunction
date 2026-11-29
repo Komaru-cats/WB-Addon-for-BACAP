@@ -1,3 +1,0 @@
-execute if score mining/9_to_5 wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/9_to_5",title:"9 to 5",title_color:"#75E1FF",desc:"Collect enough Disc Fragments to craft another producer of mysterious sounds",desc_color:"#63BDD7",tab:"Mining",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

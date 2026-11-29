@@ -1,3 +1,0 @@
-execute if score nether/bastion_sweet_bastion wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/bastion_sweet_bastion",title:"Bastion Sweet Bastion",title_color:"#75E1FF",desc:"Barter with a Piglin in a bastion with a golden axe in the main hand while wearing the Piglin's head and a piece of the golden armor",desc_color:"#63BDD7",tab:"Nether",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

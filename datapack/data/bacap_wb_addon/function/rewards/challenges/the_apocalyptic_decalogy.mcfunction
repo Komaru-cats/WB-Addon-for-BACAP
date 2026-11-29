@@ -1,3 +1,0 @@
-execute if score challenges/the_apocalyptic_decalogy wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/the_apocalyptic_decalogy",title:"The Apocalyptic Decalogy",title_color:"#FF2A2A",desc:"Have the Wither, Elder Guardian, Warden, Ravager, Ghast, Charged Creeper, Phantom, Evoker, Blaze and the Ender Dragon in one place (have them all within 48 blocks of you)",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

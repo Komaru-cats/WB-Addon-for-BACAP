@@ -1,3 +1,0 @@
-execute if score animal/youre_part_of_a_hive_mind_now wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/youre_part_of_a_hive_mind_now",title:"You're Part of a Hive Mind Now",title_color:"dark_purple",desc:"Fill your inventory with beehives, each with three Bees",desc_color:"#C900C7",tab:"Animals",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

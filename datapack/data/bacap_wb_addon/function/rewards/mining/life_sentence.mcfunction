@@ -1,3 +1,0 @@
-execute if score mining/life_sentence wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/life_sentence",title:"Life Sentence",title_color:"#75E1FF",desc:"Collect a stack of every oxidizing stage of Copper Bars, including all of their waxed variants",desc_color:"#63BDD7",tab:"Mining",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

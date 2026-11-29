@@ -1,3 +1,0 @@
-execute if score challenges/void_being wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/void_being",title:"Void Being",title_color:"#FF2A2A",desc:"Be 1000 blocks under the world",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

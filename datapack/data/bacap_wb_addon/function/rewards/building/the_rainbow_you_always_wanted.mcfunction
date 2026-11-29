@@ -1,3 +1,0 @@
-execute if score building/the_rainbow_you_always_wanted wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/the_rainbow_you_always_wanted",title:"The Rainbow You Always Wanted",title_color:"#75E1FF",desc:"Craft all 16 colors of concrete",desc_color:"#63BDD7",tab:"Building",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

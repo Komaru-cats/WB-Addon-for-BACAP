@@ -1,3 +1,0 @@
-execute if score enchanting/classic_cartoon_comedy wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/classic_cartoon_comedy",title:"Classic Cartoon Comedy",title_color:"green",desc:"Get squashed by an anvil",desc_color:"#49DB49",tab:"Enchanting",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score weaponry/who_ya_gonna_call wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/who_ya_gonna_call",title:"Who ya gonna call?",title_color:"#75E1FF",desc:"Kill a ghast using a firework's explosion",desc_color:"#63BDD7",tab:"Weaponry",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

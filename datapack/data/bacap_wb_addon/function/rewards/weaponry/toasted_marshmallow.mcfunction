@@ -1,3 +1,0 @@
-execute if score weaponry/toasted_marshmallow wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/toasted_marshmallow",title:"Toasted Marshmallow",title_color:"#75E1FF",desc:"Defeat a Ghast using a Spear enchanted with Fire Aspect",desc_color:"#63BDD7",tab:"Weaponry",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score nether/stepping_on_legos wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/stepping_on_legos",title:"Stepping on Legos",title_color:"green",desc:"Walk on some hot Magma Blocks in the Nether",desc_color:"#49DB49",tab:"Nether",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

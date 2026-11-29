@@ -1,3 +1,0 @@
-execute if score adventure/were_being_attacked wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/were_being_attacked",title:"We're being attacked!",title_color:"green",desc:"Trigger a Pillager Raid",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

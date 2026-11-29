@@ -1,3 +1,0 @@
-execute if score monsters/get_out_of_my_sky wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/get_out_of_my_sky",title:"Get Out of My Sky",title_color:"dark_purple",desc:"Get killed by a Phantom while you are 320 blocks up in the sky",desc_color:"#C900C7",tab:"Monsters",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

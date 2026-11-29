@@ -1,3 +1,0 @@
-execute if score adventure/hard_mode_activated wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/hard_mode_activated",title:"Hard Mode Activated",title_color:"green",desc:"Drink an Ominous Bottle in a Trial Chamber to cast a greater challenge",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

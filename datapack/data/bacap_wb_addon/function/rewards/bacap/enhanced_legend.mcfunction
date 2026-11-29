@@ -1,3 +1,0 @@
-execute if score bacap/enhanced_legend wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"bacap/enhanced_legend",title:"Enhanced Legend",title_color:"gold",desc:"Complete every single advancement in Enhanced Discoveries",desc_color:"#E19400",tab:"Enhanced Discoveries",type:"add",tier:"milestone"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

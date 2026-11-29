@@ -1,3 +1,0 @@
-execute if score adventure/i_am_ravager_hear_me_roar wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/i_am_ravager_hear_me_roar",title:"I am Ravager, hear me ROAR!",title_color:"green",desc:"Have a Ravager slam into your shield",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

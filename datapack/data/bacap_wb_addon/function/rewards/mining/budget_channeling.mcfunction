@@ -1,3 +1,0 @@
-execute if score mining/budget_channeling wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/budget_channeling",title:"Budget Channeling",title_color:"green",desc:"Craft a Lightning Rod using Copper Ingots",desc_color:"#49DB49",tab:"Mining",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

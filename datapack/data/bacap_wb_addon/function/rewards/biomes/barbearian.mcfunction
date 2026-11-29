@@ -1,3 +1,0 @@
-execute if score biomes/barbearian wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/barbearian",title:"Barbearian",title_color:"green",desc:"It may be illegal to hunt polar bears in real life, but not in Minecraft",desc_color:"#49DB49",tab:"Biomes",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

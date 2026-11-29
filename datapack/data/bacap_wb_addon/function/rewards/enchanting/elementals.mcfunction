@@ -1,3 +1,0 @@
-execute if score enchanting/elementals wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/elementals",title:"Elementals",title_color:"dark_purple",desc:"Kill Bogged, Stray, Husk and Drowned with a single piercing shot",desc_color:"#C900C7",tab:"Enchanting",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

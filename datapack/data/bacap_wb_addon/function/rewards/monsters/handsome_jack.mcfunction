@@ -1,3 +1,0 @@
-execute if score monsters/handsome_jack wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/handsome_jack",title:"Handsome Jack",title_color:"light_purple",desc:"Defeat a mob wearing a Jack o' Lantern on Halloween",desc_color:"#DE4ADC",tab:"Monsters",type:"add",tier:"hidden"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

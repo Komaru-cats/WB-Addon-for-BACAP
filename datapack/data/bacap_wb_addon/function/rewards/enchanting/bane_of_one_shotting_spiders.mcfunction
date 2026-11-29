@@ -1,3 +1,0 @@
-execute if score enchanting/bane_of_one_shotting_spiders wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/bane_of_one_shotting_spiders",title:"Bane of one-shotting spiders",title_color:"#75E1FF",desc:"Obtain Bane of Arthropods V",desc_color:"#63BDD7",tab:"Enchanting",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

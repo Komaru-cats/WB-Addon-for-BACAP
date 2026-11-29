@@ -1,3 +1,0 @@
-execute if score animal/driven_to_death wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/driven_to_death",title:"Driven to Death",title_color:"#75E1FF",desc:"Make the Rabbit die from falling while trying to escape from you",desc_color:"#63BDD7",tab:"Animals",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score enchanting/master_jouster wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/master_jouster",title:"Master Jouster",title_color:"dark_purple",desc:"Create a spear with all possible enchantments at max level",desc_color:"#C900C7",tab:"Enchanting",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

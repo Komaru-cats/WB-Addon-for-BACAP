@@ -1,3 +1,0 @@
-execute if score adventure/town_planner wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/town_planner",title:"Town Planner",title_color:"#75E1FF",desc:"Craft and place every type of villager workstation",desc_color:"#63BDD7",tab:"Adventure",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

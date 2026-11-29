@@ -1,3 +1,0 @@
-execute if score adventure/nobody_needs_rockets wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/nobody_needs_rockets",title:"Nobody Needs Rockets!",title_color:"#75E1FF",desc:"Use a Wind Charge to launch yourself upward at least 50 blocks",desc_color:"#63BDD7",tab:"Adventure",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

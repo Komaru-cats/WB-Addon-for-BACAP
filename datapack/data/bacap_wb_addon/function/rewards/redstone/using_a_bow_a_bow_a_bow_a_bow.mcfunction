@@ -1,3 +1,0 @@
-execute if score redstone/using_a_bow_a_bow_a_bow_a_bow wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/using_a_bow_a_bow_a_bow_a_bow",title:"Using a Bow, a Bow, a Bow, a Bow",title_color:"green",desc:"Open a Dispenser with a bow inside it while holding a bow in your mainhand and offhand",desc_color:"#49DB49",tab:"Redstone",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

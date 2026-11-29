@@ -1,3 +1,0 @@
-execute if score monsters/trampoline wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/trampoline",title:"Trampoline",title_color:"green",desc:"Bounce onto a slime block from at least 30 blocks high",desc_color:"#49DB49",tab:"Monsters",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

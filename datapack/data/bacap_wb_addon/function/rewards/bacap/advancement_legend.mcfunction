@@ -1,3 +1,0 @@
-execute if score bacap/advancement_legend wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"bacap/advancement_legend",title:"Advancement Legend",title_color:"gold",desc:"Complete every single advancement in BlazeandCave's Advancements Pack",desc_color:"#E19400",tab:"BlazeandCave's Advancements",type:"set",tier:"advancement_legend"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

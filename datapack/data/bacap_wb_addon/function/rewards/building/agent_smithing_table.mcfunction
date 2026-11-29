@@ -1,3 +1,0 @@
-execute if score building/agent_smithing_table wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/agent_smithing_table",title:"Agent Smithing Table",title_color:"green",desc:"Craft a smithing table",desc_color:"#49DB49",tab:"Building",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score nether/a_long_journey wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/a_long_journey",title:"A Long Journey",title_color:"dark_purple",desc:"Ride at least 300 meters on a lava lake riding a Strider in the End",desc_color:"#C900C7",tab:"Nether",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

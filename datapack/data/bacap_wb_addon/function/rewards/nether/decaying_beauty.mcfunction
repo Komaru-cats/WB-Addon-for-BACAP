@@ -1,3 +1,0 @@
-execute if score nether/decaying_beauty wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/decaying_beauty",title:"Decaying Beauty",title_color:"green",desc:"Pick up some Wither Roses from the damage the Wither wrought on your world",desc_color:"#49DB49",tab:"Nether",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

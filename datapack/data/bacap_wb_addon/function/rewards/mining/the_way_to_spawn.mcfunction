@@ -1,3 +1,0 @@
-execute if score mining/the_way_to_spawn wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/the_way_to_spawn",title:"The way to spawn",title_color:"green",desc:"Craft a compass in case you forgot where spawn is",desc_color:"#49DB49",tab:"Mining",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

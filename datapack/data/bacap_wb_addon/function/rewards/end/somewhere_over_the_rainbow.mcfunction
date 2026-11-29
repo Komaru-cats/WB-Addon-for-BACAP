@@ -1,3 +1,0 @@
-execute if score end/somewhere_over_the_rainbow wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/somewhere_over_the_rainbow",title:"Somewhere Over The Rainbow...",title_color:"#75E1FF",desc:"Craft all 16 shulker box types",desc_color:"#63BDD7",tab:"The End",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score end/unstoppable_force_vs_immovable_object wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/unstoppable_force_vs_immovable_object",title:"Unstoppable Force vs Immovable Object",title_color:"green",desc:"Hit a Shulker with a thrown Wind Charge",desc_color:"#49DB49",tab:"The End",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

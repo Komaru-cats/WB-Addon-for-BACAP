@@ -1,3 +1,0 @@
-execute if score challenges/celestial_protocol wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/celestial_protocol",title:"Celestial Protocol",title_color:"#FF2A2A",desc:"Reach an altitude of 100,000 blocks above the world",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score building/delicious_hot_schmoes wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/delicious_hot_schmoes",title:"Delicious, Hot Schmoes!",title_color:"#75E1FF",desc:"Place every type of cookable food on a campfire",desc_color:"#63BDD7",tab:"Building",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

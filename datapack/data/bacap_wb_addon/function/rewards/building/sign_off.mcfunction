@@ -1,3 +1,0 @@
-execute if score building/sign_off wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/sign_off",title:"Sign Off",title_color:"green",desc:"Use honeycomb to wax a sign, setting its ink for eternity",desc_color:"#49DB49",tab:"Building",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

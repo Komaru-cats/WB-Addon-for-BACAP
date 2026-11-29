@@ -1,3 +1,0 @@
-execute if score bacap/end_milestone wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"bacap/end_milestone",title:"End Milestone",title_color:"yellow", desc:"Complete every advancement in the End tab",desc_color:"#E5E74F",tab:"BlazeandCave's Advancements",type:"add",tier:"custom",custom_tier_blocks:7000000}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

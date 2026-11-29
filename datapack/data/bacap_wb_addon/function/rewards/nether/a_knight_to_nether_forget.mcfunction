@@ -1,3 +1,0 @@
-execute if score nether/a_knight_to_nether_forget wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/a_knight_to_nether_forget",title:"A Knight to Nether Forget",title_color:"#75E1FF",desc:"Use a Smithing Table to upgrade your diamond armor to netherite armor",desc_color:"#63BDD7",tab:"Nether",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

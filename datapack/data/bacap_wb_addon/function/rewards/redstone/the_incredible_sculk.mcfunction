@@ -1,3 +1,0 @@
-execute if score redstone/the_incredible_sculk wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/the_incredible_sculk",title:"The Incredible Sculk",title_color:"#75E1FF",desc:"Collect a stack of all sculk-related blocks",desc_color:"#63BDD7",tab:"Redstone",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

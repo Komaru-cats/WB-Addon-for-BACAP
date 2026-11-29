@@ -1,3 +1,0 @@
-execute if score nether/this_boat_has_legs wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/this_boat_has_legs",title:"This Boat Has Legs",title_color:"green",desc:"Ride a Strider with a Warped Fungus on a Stick",desc_color:"#49DB49",tab:"Nether",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

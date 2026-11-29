@@ -1,3 +1,0 @@
-execute if score biomes/kilometre_walk wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/kilometre_walk",title:"Kilometre Walk",title_color:"green",desc:"Travel at least 1000 blocks from the centre of the world in any direction.",desc_color:"#49DB49",tab:"Biomes",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

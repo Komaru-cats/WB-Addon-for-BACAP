@@ -1,3 +1,0 @@
-execute if score mining/weve_broken_our_last_shovel wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/weve_broken_our_last_shovel",title:"We've broken our last shovel",title_color:"dark_purple",desc:"Break every kind of shovel",desc_color:"#C900C7",tab:"Mining",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

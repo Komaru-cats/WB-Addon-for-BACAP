@@ -1,3 +1,0 @@
-execute if score redstone/we_have_liftoff wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/we_have_liftoff",title:"We Have Liftoff!",title_color:"dark_purple",desc:"Build a redstone machine that uses TNT to launch you at least 100 blocks into the stratosphere",desc_color:"#C900C7",tab:"Redstone",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

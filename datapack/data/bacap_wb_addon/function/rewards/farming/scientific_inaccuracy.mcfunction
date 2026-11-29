@@ -1,3 +1,0 @@
-execute if score farming/scientific_inaccuracy wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"farming/scientific_inaccuracy",title:"Scientific Inaccuracy",title_color:"green",desc:"Craft 9 melon slices back into a block that, when broken, will probably not give you all 9 slices back",desc_color:"#49DB49",tab:"Farming",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

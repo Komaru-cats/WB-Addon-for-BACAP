@@ -1,3 +1,0 @@
-execute if score animal/dinner_time wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/dinner_time",title:"Dinner Time",title_color:"green",desc:"Look at a Wolf that is hunting a Skeleton using Spyglass",desc_color:"#49DB49",tab:"Animals",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

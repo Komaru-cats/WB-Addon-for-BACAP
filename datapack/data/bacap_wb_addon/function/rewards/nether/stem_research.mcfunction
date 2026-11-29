@@ -1,3 +1,0 @@
-execute if score nether/stem_research wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/stem_research",title:"Stem Research",title_color:"green",desc:"Attack a huge Nether Fungi until a stem pops out",desc_color:"#49DB49",tab:"Nether",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

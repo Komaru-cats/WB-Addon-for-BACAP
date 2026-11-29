@@ -1,3 +1,0 @@
-execute if score biomes/treasure_compass wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/treasure_compass",title:"Treasure Compass",title_color:"dark_purple",desc:"Open treasure with a Dolphin's help",desc_color:"#C900C7",tab:"Biomes",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

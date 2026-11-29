@@ -1,3 +1,0 @@
-execute if score monsters/suspicious_duel wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/suspicious_duel",title:"Suspicious Duel",title_color:"#75E1FF",desc:"Look at a Skeleton who decided to have a duel with another Skeleton using a spyglass",desc_color:"#63BDD7",tab:"Monsters",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

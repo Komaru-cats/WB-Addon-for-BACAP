@@ -1,3 +1,0 @@
-execute if score biomes/captain_america wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/captain_america",title:"Captain America",title_color:"dark_purple",desc:"Get completely frozen inside two blocks of Powder Snow for a loooong time.",desc_color:"#C900C7",tab:"Biomes",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

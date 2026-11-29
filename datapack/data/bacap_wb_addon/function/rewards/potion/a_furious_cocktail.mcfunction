@@ -1,3 +1,0 @@
-execute if score potion/a_furious_cocktail wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"potion/a_furious_cocktail",title:"A Furious Cocktail",title_color:"dark_purple",desc:"Have every potion effect applied at the same time",desc_color:"#C900C7",tab:"Potions",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

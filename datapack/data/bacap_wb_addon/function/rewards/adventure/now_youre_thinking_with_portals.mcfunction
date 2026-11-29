@@ -1,3 +1,0 @@
-execute if score adventure/now_youre_thinking_with_portals wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/now_youre_thinking_with_portals",title:"Now You’re Thinking With Portals",title_color:"green",desc:"Find a broken Nether Portal in the Overworld",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

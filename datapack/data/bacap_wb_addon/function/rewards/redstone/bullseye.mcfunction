@@ -1,3 +1,0 @@
-execute if score redstone/bullseye wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/bullseye",title:"Bullseye",title_color:"dark_purple",desc:"Hit the bullseye of a Target Block with an arrow from 30 blocks away",desc_color:"#C900C7",tab:"Redstone",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

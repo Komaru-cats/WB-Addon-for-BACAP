@@ -1,3 +1,0 @@
-execute if score adventure/secret_of_the_igloo wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/secret_of_the_igloo",title:"Secret of the Igloo",title_color:"green",desc:"Find an igloo in a snowy tundra",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

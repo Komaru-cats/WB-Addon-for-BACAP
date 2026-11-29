@@ -1,3 +1,0 @@
-execute if score monsters/dead_really_dont_die wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/dead_really_dont_die",title:"Dead Really Don’t Die",title_color:"#75E1FF",desc:"Give a zombie a Totem... so that you have to kill it twice",desc_color:"#63BDD7",tab:"Monsters",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

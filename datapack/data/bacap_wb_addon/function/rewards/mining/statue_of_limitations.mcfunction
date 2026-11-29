@@ -1,3 +1,0 @@
-execute if score mining/statue_of_limitations wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/statue_of_limitations",title:"Statue of Limitations",title_color:"dark_purple",desc:"Collect a stack of every oxidizing stage of Copper Golem Statues, including all of their waxed variants",desc_color:"#C900C7",tab:"Mining",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

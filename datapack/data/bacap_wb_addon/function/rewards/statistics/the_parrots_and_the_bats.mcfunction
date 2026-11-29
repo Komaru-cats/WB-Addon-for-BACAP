@@ -1,3 +1,0 @@
-execute if score statistics/the_parrots_and_the_bats wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"statistics/the_parrots_and_the_bats",title:"The Parrots and the Bats",title_color:"green",desc:"Breed 100 animals",desc_color:"#49DB49",tab:"Statistics",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

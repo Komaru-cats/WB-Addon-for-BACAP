@@ -1,3 +1,0 @@
-execute if score end/cow_jumped_over_the_moon wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/cow_jumped_over_the_moon",title:"Cow Jumped Over The Moon",title_color:"dark_purple",desc:"Bring a cow from the Overworld to the End and then kill it",desc_color:"#C900C7",tab:"The End",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

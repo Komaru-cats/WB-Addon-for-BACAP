@@ -1,3 +1,0 @@
-execute if score farming/aquatic_biofuel wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"farming/aquatic_biofuel",title:"Aquatic Biofuel",title_color:"green",desc:"Craft a dried kelp block for use as a great fuel source",desc_color:"#49DB49",tab:"Farming",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

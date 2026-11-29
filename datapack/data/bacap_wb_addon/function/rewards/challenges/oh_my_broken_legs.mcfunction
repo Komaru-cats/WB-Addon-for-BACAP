@@ -1,3 +1,0 @@
-execute if score challenges/oh_my_broken_legs wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/oh_my_broken_legs",title:"Oh, My Broken Legs",title_color:"#FF2A2A",desc:"Survive a fall from 1000 blocks above the world without landing on any blocks that soften the fall, with an empty inventory, and without any effects",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

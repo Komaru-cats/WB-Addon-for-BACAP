@@ -1,3 +1,0 @@
-execute if score challenges/my_little_pig wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/my_little_pig",title:"My Little Pig",title_color:"#FF2A2A",desc:"Be 10,000 blocks above the world while riding a Pig",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

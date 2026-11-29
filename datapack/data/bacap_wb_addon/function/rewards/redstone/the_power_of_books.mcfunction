@@ -1,3 +1,0 @@
-execute if score redstone/the_power_of_books wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/the_power_of_books",title:"The Power of Books",title_color:"green",desc:"Read the power signal of a Chiseled Bookshelf using a comparator",desc_color:"#49DB49",tab:"Redstone",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

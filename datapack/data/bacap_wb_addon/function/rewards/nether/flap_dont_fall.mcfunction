@@ -1,3 +1,0 @@
-execute if score nether/flap_dont_fall wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/flap_dont_fall",title:"Flap, Don't Fall",title_color:"dark_purple",desc:"Visit all the Nether biomes in one flight while staying below the roof of the Nether",desc_color:"#C900C7",tab:"Nether",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

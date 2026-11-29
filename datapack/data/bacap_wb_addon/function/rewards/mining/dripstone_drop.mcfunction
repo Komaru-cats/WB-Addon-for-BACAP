@@ -1,3 +1,0 @@
-execute if score mining/dripstone_drop wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/dripstone_drop",title:"Dripstone Drop",title_color:"#75E1FF",desc:"Survive a fall of at least 10 blocks onto some Pointed Dripstone",desc_color:"#63BDD7",tab:"Mining",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

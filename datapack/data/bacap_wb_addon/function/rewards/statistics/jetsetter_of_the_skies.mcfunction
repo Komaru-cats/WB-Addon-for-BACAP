@@ -1,3 +1,0 @@
-execute if score statistics/jetsetter_of_the_skies wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"statistics/jetsetter_of_the_skies",title:"Jetsetter of the Skies",title_color:"light_purple",desc:"Fly 10,000km with elytra",desc_color:"#DE4ADC",tab:"Statistics",type:"add",tier:"hidden"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score animal/so_i_got_that_going_for_me wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/so_i_got_that_going_for_me",title:"So I got that going for me",title_color:"green",desc:"Breed two llamas with hay",desc_color:"#49DB49",tab:"Animals",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

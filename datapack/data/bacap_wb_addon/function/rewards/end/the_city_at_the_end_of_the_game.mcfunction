@@ -1,3 +1,0 @@
-execute if score end/the_city_at_the_end_of_the_game wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/the_city_at_the_end_of_the_game",title:"The City at the End of the Game",title_color:"green",desc:"Go on in, what could happen?",desc_color:"#49DB49",tab:"The End",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

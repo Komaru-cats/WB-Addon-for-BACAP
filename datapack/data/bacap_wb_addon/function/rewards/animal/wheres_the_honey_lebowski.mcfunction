@@ -1,3 +1,0 @@
-execute if score animal/wheres_the_honey_lebowski wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/wheres_the_honey_lebowski",title:"WHERE'S THE HONEY LEBOWSKI",title_color:"dark_purple",desc:"Drink 100 bottles of honey",desc_color:"#C900C7",tab:"Animals",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

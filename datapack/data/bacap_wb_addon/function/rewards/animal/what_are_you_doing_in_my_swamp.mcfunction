@@ -1,3 +1,0 @@
-execute if score animal/what_are_you_doing_in_my_swamp wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/what_are_you_doing_in_my_swamp",title:"What Are You Doing in My Swamp",title_color:"dark_purple",desc:"Arrange a meeting of all your pets with all variants of Frogs in the swamp (have them all within 16 blocks of you)",desc_color:"#C900C7",tab:"Animals",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

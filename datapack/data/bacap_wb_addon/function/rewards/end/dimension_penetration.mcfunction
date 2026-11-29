@@ -1,3 +1,0 @@
-execute if score end/dimension_penetration wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"end/dimension_penetration",title:"Dimension Penetration",title_color:"dark_purple",desc:"Get hit by an arrow that has visited every dimension during its lifetime",desc_color:"#C900C7",tab:"The End",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

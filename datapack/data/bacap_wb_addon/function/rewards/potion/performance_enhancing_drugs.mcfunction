@@ -1,3 +1,0 @@
-execute if score potion/performance_enhancing_drugs wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"potion/performance_enhancing_drugs",title:"Performance-Enhancing Drugs",title_color:"green",desc:"Brew a Speed Potion for cheating on athletics",desc_color:"#49DB49",tab:"Potions",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

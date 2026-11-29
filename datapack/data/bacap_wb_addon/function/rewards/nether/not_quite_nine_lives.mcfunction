@@ -1,3 +1,0 @@
-execute if score nether/not_quite_nine_lives wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/not_quite_nine_lives",title:"Not Quite 'Nine' Lives",title_color:"#75E1FF",desc:"Charge a Respawn Anchor to the maximum",desc_color:"#63BDD7",tab:"Nether",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

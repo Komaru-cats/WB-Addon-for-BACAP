@@ -1,3 +1,0 @@
-execute if score nether/nether_say_die wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/nether_say_die",title:"Nether Say Die",title_color:"green",desc:"Excavate out some Ancient Debris from deep beneath the lava oceans",desc_color:"#49DB49",tab:"Nether",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

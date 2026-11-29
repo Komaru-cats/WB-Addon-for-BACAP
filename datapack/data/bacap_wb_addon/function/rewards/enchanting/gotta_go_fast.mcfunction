@@ -1,3 +1,0 @@
-execute if score enchanting/gotta_go_fast wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/gotta_go_fast",title:"Gotta Go Fast!",title_color:"#75E1FF",desc:"Obtain the Soul Speed enchantment from a Bastion or bartering with Piglins",desc_color:"#63BDD7",tab:"Enchanting",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

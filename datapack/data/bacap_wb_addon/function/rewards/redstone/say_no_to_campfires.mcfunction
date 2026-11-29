@@ -1,3 +1,0 @@
-execute if score redstone/say_no_to_campfires wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/say_no_to_campfires",title:"Say NO to Campfires",title_color:"#75E1FF",desc:"Place a dispenser next to a beehive to automate your buzzing buddies’ work",desc_color:"#63BDD7",tab:"Redstone",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

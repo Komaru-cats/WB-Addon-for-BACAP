@@ -1,3 +1,0 @@
-execute if score monsters/sands_the_skeleton wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/sands_the_skeleton",title:"Sands the Skeleton",title_color:"green",desc:"Kill a Parched. Be careful around weakness arrows!",desc_color:"#49DB49",tab:"Monsters",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

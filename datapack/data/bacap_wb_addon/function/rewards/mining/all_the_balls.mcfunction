@@ -1,3 +1,0 @@
-execute if score mining/all_the_balls wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/all_the_balls",title:"All the Balls!",title_color:"#75E1FF",desc:"Create every Sulfur Cube archetype from putting different blocks into them",desc_color:"#63BDD7",tab:"Mining",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

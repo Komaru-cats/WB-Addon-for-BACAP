@@ -1,3 +1,0 @@
-execute if score weaponry/king_of_the_sea wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/king_of_the_sea",title:"King of the Sea",title_color:"dark_purple",desc:"Kill a drowned using a trident from at least 30 metres",desc_color:"#C900C7",tab:"Weaponry",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score redstone/sticky_parts wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/sticky_parts",title:"Sticky Parts",title_color:"green",desc:"Craft a sticky piston so you can pull things",desc_color:"#49DB49",tab:"Redstone",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

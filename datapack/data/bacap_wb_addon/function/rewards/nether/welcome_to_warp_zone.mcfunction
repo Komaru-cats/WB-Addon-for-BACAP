@@ -1,3 +1,0 @@
-execute if score nether/welcome_to_warp_zone wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/welcome_to_warp_zone",title:"Welcome to Warp Zone!",title_color:"#75E1FF",desc:"Craft every item made out of warped wood",desc_color:"#63BDD7",tab:"Nether",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

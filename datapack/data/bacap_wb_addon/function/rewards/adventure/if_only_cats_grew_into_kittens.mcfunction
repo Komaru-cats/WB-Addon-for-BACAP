@@ -1,3 +1,0 @@
-execute if score adventure/if_only_cats_grew_into_kittens wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/if_only_cats_grew_into_kittens",title:"If only cats grew into kittens",title_color:"green",desc:"Breed two cats together to get a kitty!",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

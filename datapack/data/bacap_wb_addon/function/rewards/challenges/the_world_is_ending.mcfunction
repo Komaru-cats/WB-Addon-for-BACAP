@@ -1,3 +1,0 @@
-execute if score challenges/the_world_is_ending wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/the_world_is_ending",title:"The World Is Ending",title_color:"#FF2A2A",desc:"Summon ten withers at once",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

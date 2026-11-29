@@ -1,3 +1,0 @@
-execute if score adventure/music_to_my_ears wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/music_to_my_ears",title:"Music To My Ears",title_color:"green",desc:"Play a music disc in a jukebox",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

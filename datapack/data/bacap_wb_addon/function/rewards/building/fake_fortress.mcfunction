@@ -1,3 +1,0 @@
-execute if score building/fake_fortress wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/fake_fortress",title:"Fake fortress",title_color:"green",desc:"Craft or collect all forms of nether brick and red nether brick",desc_color:"#49DB49",tab:"Building",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

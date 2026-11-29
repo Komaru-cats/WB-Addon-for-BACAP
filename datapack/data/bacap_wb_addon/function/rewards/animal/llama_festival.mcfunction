@@ -1,3 +1,0 @@
-execute if score animal/llama_festival wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/llama_festival",title:"Llama Festival",title_color:"#75E1FF",desc:"Sit on Llamas with all 16 colors of carpet. Getting off will reset your progress",desc_color:"#63BDD7",tab:"Animals",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

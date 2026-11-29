@@ -1,3 +1,0 @@
-execute if score animal/just_keeps_going wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/just_keeps_going",title:"Just Keeps Going",title_color:"dark_purple",desc:"Eat Rabbit Stew, then avoid eating for the next 3 in-game days",desc_color:"#C900C7",tab:"Animals",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

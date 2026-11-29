@@ -1,3 +1,0 @@
-execute if score mining/living_like_kings wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/living_like_kings",title:"Living Like Kings",title_color:"green",desc:"Make yourself shiny with golden armor",desc_color:"#49DB49",tab:"Mining",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

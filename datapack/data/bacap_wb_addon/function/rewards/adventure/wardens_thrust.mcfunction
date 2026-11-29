@@ -1,3 +1,0 @@
-execute if score adventure/wardens_thrust wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/wardens_thrust",title:"Warden's Thrust",title_color:"dark_purple",desc:"Soar with an Elytra from a Warden's sonic boom attack",desc_color:"#C900C7",tab:"Adventure",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

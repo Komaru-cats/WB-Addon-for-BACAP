@@ -1,3 +1,0 @@
-execute if score farming/doctors_hate_this_simple_trick wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"farming/doctors_hate_this_simple_trick",title:"Doctors Hate This Simple Trick",title_color:"dark_purple",desc:"Eat an Enchanted Golden Apple every day for 30 in-game days",desc_color:"#C900C7",tab:"Farming",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

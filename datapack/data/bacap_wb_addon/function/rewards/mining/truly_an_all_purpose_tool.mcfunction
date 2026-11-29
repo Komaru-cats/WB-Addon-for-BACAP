@@ -1,3 +1,0 @@
-execute if score mining/truly_an_all_purpose_tool wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/truly_an_all_purpose_tool",title:"Truly an all-purpose tool",title_color:"green",desc:"Use Shears to remove the block from inside a Sulfur Cube",desc_color:"#49DB49",tab:"Mining",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

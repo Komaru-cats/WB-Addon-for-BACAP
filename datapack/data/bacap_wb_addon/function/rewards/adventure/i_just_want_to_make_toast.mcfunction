@@ -1,3 +1,0 @@
-execute if score adventure/i_just_want_to_make_toast wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/i_just_want_to_make_toast",title:"I just want to make toast!",title_color:"green",desc:"Name a bunny 'Toast'",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score adventure/ive_got_a_bad_feeling_about_this wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/ive_got_a_bad_feeling_about_this",title:"I've got a bad feeling about this",title_color:"green",desc:"Kill a raid captain. I’d warn against drinking that bottle they dropped…",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

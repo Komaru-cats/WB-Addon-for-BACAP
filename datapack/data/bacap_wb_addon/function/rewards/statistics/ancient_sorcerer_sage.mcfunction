@@ -1,3 +1,0 @@
-execute if score statistics/ancient_sorcerer_sage wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"statistics/ancient_sorcerer_sage",title:"Ancient Sorcerer Sage",title_color:"light_purple",desc:"Enchant 1000 items",desc_color:"#DE4ADC",tab:"Statistics",type:"add",tier:"hidden"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

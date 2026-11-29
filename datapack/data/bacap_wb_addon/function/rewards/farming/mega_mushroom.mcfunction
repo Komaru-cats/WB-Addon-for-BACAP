@@ -1,3 +1,0 @@
-execute if score farming/mega_mushroom wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"farming/mega_mushroom",title:"Mega Mushroom",title_color:"green",desc:"Grow a giant mushroom and then harvest it with silk touch",desc_color:"#49DB49",tab:"Farming",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

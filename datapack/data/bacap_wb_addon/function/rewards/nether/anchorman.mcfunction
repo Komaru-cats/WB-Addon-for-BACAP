@@ -1,3 +1,0 @@
-execute if score nether/anchorman wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/anchorman",title:"Anchorman",title_color:"green",desc:"Craft a Respawn Anchor using Crying Obsidian and Glowstone then place it down",desc_color:"#49DB49",tab:"Nether",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

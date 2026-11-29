@@ -1,3 +1,0 @@
-execute if score statistics/legend_of_the_races wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"statistics/legend_of_the_races",title:"Legend of the Races",title_color:"light_purple",desc:"Ride a Horse that moves faster than 14.4 blocks per second",desc_color:"#DE4ADC",tab:"Statistics",type:"add",tier:"hidden"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

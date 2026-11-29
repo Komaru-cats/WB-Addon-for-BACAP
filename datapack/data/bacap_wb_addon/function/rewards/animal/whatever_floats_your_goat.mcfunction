@@ -1,3 +1,0 @@
-execute if score animal/whatever_floats_your_goat wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/whatever_floats_your_goat",title:"Whatever Floats Your Goat!",title_color:"green",desc:"Get in a Boat and float with a Goat",desc_color:"#49DB49",tab:"Animals",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

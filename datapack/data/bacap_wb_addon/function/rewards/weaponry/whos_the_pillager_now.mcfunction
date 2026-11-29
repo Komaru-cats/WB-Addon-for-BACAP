@@ -1,3 +1,0 @@
-execute if score weaponry/whos_the_pillager_now wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/whos_the_pillager_now",title:"Who's the Pillager Now?",title_color:"green",desc:"Give a Pillager a taste of their own medicine",desc_color:"#49DB49",tab:"Weaponry",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

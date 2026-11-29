@@ -1,3 +1,0 @@
-execute if score mining/bouncy_beats wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"mining/bouncy_beats",title:"Bouncy Beats",title_color:"#75E1FF",desc:"Find the Bounce music disc in an Abandoned Mineshaft that intersects with a Sulfur Cave",desc_color:"#63BDD7",tab:"Mining",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

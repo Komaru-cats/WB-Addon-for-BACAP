@@ -1,3 +1,0 @@
-execute if score nether/diamonds_are_not_forever wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/diamonds_are_not_forever",title:"Diamonds Are Not Forever",title_color:"green",desc:"Use Gold Ingots and Netherite Scrap to make a Netherite Ingot",desc_color:"#49DB49",tab:"Nether",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

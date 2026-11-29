@@ -1,3 +1,0 @@
-execute if score challenges/pooch_purge_pilot wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/pooch_purge_pilot",title:"Pooch Purge Pilot",title_color:"#FF2A2A",desc:"Kill every type of Wolf in their biomes without dismounting a Llama",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

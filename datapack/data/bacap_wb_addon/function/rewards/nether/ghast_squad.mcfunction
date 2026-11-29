@@ -1,3 +1,0 @@
-execute if score nether/ghast_squad wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/ghast_squad",title:"Ghast Squad",title_color:"light_purple",desc:"Ride a Happy Ghast together with 3 other players",desc_color:"#DE4ADC",tab:"Nether",type:"add",tier:"hidden"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

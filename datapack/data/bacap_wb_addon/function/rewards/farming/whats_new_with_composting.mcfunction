@@ -1,3 +1,0 @@
-execute if score farming/whats_new_with_composting wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"farming/whats_new_with_composting",title:"What's new with composting?",title_color:"dark_purple",desc:"Compost every type of compostable item in a Composter",desc_color:"#C900C7",tab:"Farming",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

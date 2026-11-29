@@ -1,3 +1,0 @@
-execute if score building/i_dont_like_sand wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"building/i_dont_like_sand",title:"I don't like sand",title_color:"green",desc:"It's coarse, and rough, and irritating, and it gets everywhere",desc_color:"#49DB49",tab:"Building",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

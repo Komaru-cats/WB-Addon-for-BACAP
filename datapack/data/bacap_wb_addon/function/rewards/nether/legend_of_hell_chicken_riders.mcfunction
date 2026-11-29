@@ -1,3 +1,0 @@
-execute if score nether/legend_of_hell_chicken_riders wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"nether/legend_of_hell_chicken_riders",title:"Legend of Hell Chicken Riders",title_color:"#75E1FF",desc:"Kill a chicken jockey in the nether",desc_color:"#63BDD7",tab:"Nether",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

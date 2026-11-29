@@ -1,3 +1,0 @@
-execute if score challenges/no_shield_please wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/no_shield_please",title:"No Shield, Please",title_color:"#FF2A2A",desc:"Break a fully durable shield by blocking a single blow",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

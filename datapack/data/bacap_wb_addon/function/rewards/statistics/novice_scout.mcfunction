@@ -1,3 +1,0 @@
-execute if score statistics/novice_scout wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"statistics/novice_scout",title:"Novice Scout",title_color:"green",desc:"Ride a Horse that moves faster than 9 blocks per second",desc_color:"#49DB49",tab:"Statistics",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

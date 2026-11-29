@@ -1,3 +1,0 @@
-execute if score biomes/australia wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/australia",title:"Australia",title_color:"green",desc:"Flip a warm Pig and stick it on the ceiling of the grass block (stay within 8 blocks of it)",desc_color:"#49DB49",tab:"Biomes",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score weaponry/glowball wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/glowball",title:"Glowball",title_color:"dark_purple",desc:"Hit the Glow Squid in the air with a snowball",desc_color:"#C900C7",tab:"Weaponry",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

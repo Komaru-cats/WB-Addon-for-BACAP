@@ -1,3 +1,0 @@
-execute if score adventure/awards_ceremony wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/awards_ceremony",title:"Awards Ceremony",title_color:"light_purple",desc:"Have an Allay present to you a trophy awarded from completing one of the advancements",desc_color:"#DE4ADC",tab:"Adventure",type:"add",tier:"hidden"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

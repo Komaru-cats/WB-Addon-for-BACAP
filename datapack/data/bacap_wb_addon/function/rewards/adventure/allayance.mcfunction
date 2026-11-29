@@ -1,3 +1,0 @@
-execute if score adventure/allayance wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/allayance",title:"Allayance",title_color:"green",desc:"Rescue an Allay from a Pillager Outpost or Woodland Mansion and give it something to play with",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

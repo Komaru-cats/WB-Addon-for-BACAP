@@ -1,3 +1,0 @@
-execute if score animal/camel_adventure wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/camel_adventure",title:"Camel Adventure",title_color:"dark_purple",desc:"Travel to a desert temple, Village house and a Pillager outpost in desert without dismounting from the Camel",desc_color:"#C900C7",tab:"Animals",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

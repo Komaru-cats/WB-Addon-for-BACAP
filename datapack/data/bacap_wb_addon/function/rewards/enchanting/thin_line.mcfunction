@@ -1,3 +1,0 @@
-execute if score enchanting/thin_line wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/thin_line",title:"Thin Line",title_color:"dark_purple",desc:"Hold an item that displays the message \"Too Expensive\" when you attempt to use it in an anvil",desc_color:"#C900C7",tab:"Enchanting",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

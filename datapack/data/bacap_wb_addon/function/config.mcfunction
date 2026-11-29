@@ -38,4 +38,3 @@ tellraw @s [{"text":"[ ","color":"white","click_event":{"action":"run_command","
 tellraw @s {"text": ""}
 tellraw @s [{"translate":"Tip: Players can check the World Size anytime using /trigger wb_world_size","color":"#C1C1C1","italic":true}]
 tellraw @s {"text":"                                             ","color":"dark_gray","strikethrough":true}
-function bacap_wb_addon:config/version

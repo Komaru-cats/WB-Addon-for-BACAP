@@ -1,3 +1,0 @@
-execute if score weaponry/warden_extinction wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"weaponry/warden_extinction",title:"Warden Extinction",title_color:"dark_purple",desc:"Deal 250 hearts of damage in a single hit using the Mace… to one-shot a Warden",desc_color:"#C900C7",tab:"Weaponry",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score biomes/edge_of_the_jungle wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/edge_of_the_jungle",title:"Edge of the Jungle",title_color:"light_purple",desc:"Enter a Modified Jungle Edge - the rarest biome in Minecraft",desc_color:"#DE4ADC",tab:"Biomes",type:"add",tier:"hidden"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

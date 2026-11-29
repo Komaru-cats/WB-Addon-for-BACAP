@@ -1,3 +1,0 @@
-execute if score enchanting/pick_like_silk wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"enchanting/pick_like_silk",title:"Pick Like Silk",title_color:"dark_purple",desc:"Use a Silk Touch enchanted pickaxe to obtain diamond ore as a block",desc_color:"#C900C7",tab:"Enchanting",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

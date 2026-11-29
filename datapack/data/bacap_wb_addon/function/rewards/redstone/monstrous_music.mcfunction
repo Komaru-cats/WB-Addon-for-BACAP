@@ -1,3 +1,0 @@
-execute if score redstone/monstrous_music wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/monstrous_music",title:"Monstrous Music",title_color:"dark_purple",desc:"Play Note Blocks with each type of mob head above it",desc_color:"#C900C7",tab:"Redstone",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

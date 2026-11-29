@@ -1,3 +1,0 @@
-execute if score statistics/frustrated_trader wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"statistics/frustrated_trader",title:"Frustrated Trader",title_color:"#75E1FF",desc:"Break workstation blocks 250 times",desc_color:"#63BDD7",tab:"Statistics",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

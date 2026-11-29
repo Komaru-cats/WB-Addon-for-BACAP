@@ -1,3 +1,0 @@
-execute if score farming/care_for_the_environment wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"farming/care_for_the_environment",title:"Care For the Environment",title_color:"green",desc:"Plant down a sapling",desc_color:"#49DB49",tab:"Farming",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

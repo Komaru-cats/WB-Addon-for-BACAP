@@ -1,3 +1,0 @@
-execute if score biomes/advanced_horse_transport wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/advanced_horse_transport",title:"Advanced Horse Transport",title_color:"dark_purple",desc:"Swim in an ocean with 3 or more Horses on a lead under the Dolphins grace effect",desc_color:"#C900C7",tab:"Biomes",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

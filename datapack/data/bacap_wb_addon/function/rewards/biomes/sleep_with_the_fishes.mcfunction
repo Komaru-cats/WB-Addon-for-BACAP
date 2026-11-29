@@ -1,3 +1,0 @@
-execute if score biomes/sleep_with_the_fishes wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"biomes/sleep_with_the_fishes",title:"Sleep with the Fishes",title_color:"dark_purple",desc:"Spend a day underwater",desc_color:"#C900C7",tab:"Biomes",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

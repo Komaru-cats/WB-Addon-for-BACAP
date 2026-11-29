@@ -1,3 +1,0 @@
-execute if score challenges/how_did_you_end_up_here wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"challenges/how_did_you_end_up_here",title:"How Did You End Up Here",title_color:"#FF2A2A",desc:"Kill a Bat in the End below the height of the world",desc_color:"#DC2727",tab:"Super Challenges",type:"add",tier:"super_challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

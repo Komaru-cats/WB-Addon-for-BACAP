@@ -1,3 +1,0 @@
-execute if score statistics/happy_1000_days wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"statistics/happy_1000_days",title:"Happy 1000 Days!",title_color:"light_purple",desc:"Play for 1000 Minecraft days",desc_color:"#DE4ADC",tab:"Statistics",type:"add",tier:"hidden"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

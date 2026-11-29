@@ -1,3 +1,0 @@
-execute if score adventure/crafting_a_new_look wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/crafting_a_new_look",title:"Crafting a New Look",title_color:"green",desc:"Use a Smithing Template to apply a trim to a piece of armor",desc_color:"#49DB49",tab:"Adventure",type:"add",tier:"task"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

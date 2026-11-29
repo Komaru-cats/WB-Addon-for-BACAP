@@ -1,3 +1,0 @@
-execute if score redstone/what_do_you_know_about_pistons wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/what_do_you_know_about_pistons",title:"What Do You Know About Pistons",title_color:"dark_purple",desc:"Craft 1000 pistons",desc_color:"#C900C7",tab:"Redstone",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

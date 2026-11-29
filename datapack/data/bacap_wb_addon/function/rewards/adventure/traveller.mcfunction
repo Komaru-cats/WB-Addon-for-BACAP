@@ -1,3 +1,0 @@
-execute if score adventure/traveller wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"adventure/traveller",title:"Traveller",title_color:"#75E1FF",desc:"Travel to every type of village and trade with a villager in each",desc_color:"#63BDD7",tab:"Adventure",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

@@ -1,3 +1,0 @@
-execute if score monsters/mollusc_man wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/mollusc_man",title:"Mollusc Man",title_color:"#75E1FF",desc:"Defeat a Drowned that is holding a nautilus shell",desc_color:"#63BDD7",tab:"Monsters",type:"add",tier:"goal"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

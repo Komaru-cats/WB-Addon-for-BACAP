@@ -1,3 +1,0 @@
-execute if score redstone/splatfest wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"redstone/splatfest",title:"Splatfest",title_color:"dark_purple",desc:"Have at least 100 of each type of Chicken Egg fired in the air at once within 48 blocks of you",desc_color:"#C900C7",tab:"Redstone",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

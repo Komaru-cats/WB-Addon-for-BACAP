@@ -1,3 +1,0 @@
-execute if score statistics/ancient_kung_fu_master wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"statistics/ancient_kung_fu_master",title:"Ancient Kung Fu Master",title_color:"dark_purple",desc:"Sneak 10km",desc_color:"#C900C7",tab:"Statistics",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

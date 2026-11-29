@@ -1,3 +1,0 @@
-execute if score animal/sniffer-sniff-event wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/sniffer-sniff-event",title:"SnifferSniffEvent",title_color:"dark_purple",desc:"Introduce a Sniffer to a Warden so they can have a sniff-off",desc_color:"#C900C7",tab:"Animals",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

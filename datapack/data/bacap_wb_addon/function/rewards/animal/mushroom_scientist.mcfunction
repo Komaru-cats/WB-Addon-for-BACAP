@@ -1,3 +1,0 @@
-execute if score animal/mushroom_scientist wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"animal/mushroom_scientist",title:"Mushroom Scientist",title_color:"dark_purple",desc:"Strike a mooshroom with lightning and see what happens",desc_color:"#C900C7",tab:"Animals",type:"add",tier:"challenge"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

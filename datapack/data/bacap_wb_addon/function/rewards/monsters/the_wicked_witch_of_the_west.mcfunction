@@ -1,3 +1,0 @@
-execute if score monsters/the_wicked_witch_of_the_west wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"monsters/the_wicked_witch_of_the_west",title:"The Wicked Witch of the West",title_color:"light_purple",desc:"Convert your way to a Witch Chicken Jockey",desc_color:"#DE4ADC",tab:"Monsters",type:"add",tier:"hidden"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv

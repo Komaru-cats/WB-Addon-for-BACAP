@@ -1,3 +1,0 @@
-execute if score statistics/totem_immortal wb matches 1 run return 0
-data modify storage bacap_wb_addon:temp current_adv set value {adv_id:"statistics/totem_immortal",title:"Totem Immortal",title_color:"light_purple",desc:"Spend 1000 totems of undying",desc_color:"#DE4ADC",tab:"Statistics",type:"add",tier:"hidden"}
-function bacap_wb_addon:queue/process_reward with storage bacap_wb_addon:temp current_adv
